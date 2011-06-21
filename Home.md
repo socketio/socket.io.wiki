@@ -13,3 +13,7 @@
   * [yrashk/socket.io-erlang](https://github.com/yrashk/socket.io-erlang)
 * **Java**
   * [ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
+* **Perl**
+  * [vti/pocketio](https://github.com/vti/pocketio)
+* **Go**
+  * [madari/go-socket.io](https://github.com/madari/go-socket.io)
