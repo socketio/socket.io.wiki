@@ -17,3 +17,7 @@
   * [vti/pocketio](https://github.com/vti/pocketio)
 * **Go**
   * [madari/go-socket.io](https://github.com/madari/go-socket.io)
+* **Python**
+  * [MrJoes/tornadio](https://github.com/MrJoes/tornadio)
+* **Ruby**
+  * [markjeee/Socket.IO-rack](https://github.com/markjeee/Socket.IO-rack)
