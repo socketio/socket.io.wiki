@@ -6,3 +6,10 @@
 ### Articles and Recipes
 
 * [Nginx and Socket.IO](http://www.letseehere.com/reverse-proxy-web-sockets)
+
+### In other languages
+
+* **Erlang**
+  * [yrashk/socket.io-erlang](https://github.com/yrashk/socket.io-erlang)
+* **Java**
+  * [https://github.com/ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
