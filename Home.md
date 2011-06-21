@@ -9,8 +9,9 @@
 
 ### Presentations and slides
 
-* [nodecamp.eu 2011](http://www.slideshare.net/3rdEden/socketio-8284496)
-* [nodeconf 2011](http://cl.ly/0B0C3f133K1m3j422n0K)
+* [nodecamp.eu 2011 (slides)](http://www.slideshare.net/3rdEden/socketio-8284496)
+* [nodeconf 2011 (slides)](http://cl.ly/0B0C3f133K1m3j422n0K)
+* [camp.nodejs 2010 (video)](http://camp.nodejs.org/videos/session-06_socketio_workshop-guillermo_rauch.html)
 
 ### In other languages
 
