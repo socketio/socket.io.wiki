@@ -34,6 +34,17 @@ The following options can be configured.
 * **heartbeat timeout** defaults to `15` seconds
  * The timeout for the client when it should send a new heart beat to the server. This value is send to the client after a successful handshake.
 
+* **heartbeat interval** defaults to `20` seconds
+ * The timeout for the server, we should receive a heartbeat from the client within this interval. This should be greater than the `heartbeat timeout`.
+
+* **polling duration** defaults to `20` seconds
+ * The maximum duration of one HTTP poll, if it exceeds this limit it will be closed.
+
+* **flash policy server** defaults to `true`
+ * Enable the flash policy server if the flashsocket transport is enabled.
+
+* **flash policy port** defaults to `843`
+ * By default the Adobe Flash Player will check port 843 on your server to see if flashsocket connections are allowed. Because the port number is below 843 you will need root privileges to bind to that port. Some users forward port 843 to a higher number so they don't have run the node instance as root.
 
 
 # Using the configure method
