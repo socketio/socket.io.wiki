@@ -23,7 +23,17 @@ The following options can be configured.
  * A array of allowed transport methods.
 
 * **authorization** defaults to `false`
- * A function that should be called
+ * A function this called when the client is performing a handshake with the server.
+
+* **log level** defaults to `3`
+ * The amount of detail that the server should output to the logger.
+
+* **close timeout** defaults to `25` seconds
+ * The timeout for the client, when it closes the connection it still X amounts of seconds to do re open of the connection. This value is send to the client after a successful handshake.
+
+* **heartbeat timeout** defaults to `15` seconds
+ * The timeout for the client when it should send a new heart beat to the server. This value is send to the client after a successful handshake.
+
 
 
 # Using the configure method
