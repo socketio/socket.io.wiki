@@ -20,7 +20,7 @@ The following options can be configured.
  * The begin point where Socket.IO starts looking for incoming connections. This should be the same between the client and the server.
 
 * **transports** defaults to `websocket, htmlfile, xhr-polling, jsonp-polling`
- * A array of allowed transport methods.
+ * A array of allowed transport methods. The flashsocket transport is disabled by default, and can be enabled by setting the transports with the `flashsocket` option included.
 
 * **authorization** defaults to `false`
  * A function this called when the client is performing a handshake with the server.
