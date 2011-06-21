@@ -61,31 +61,40 @@ The following options can be configured.
 * **browser client handler** defaults to `false`
  * A function that should serve all static handling, including socket.io.js et al.
 
-### authorization
-The authorization function receives 2 arguments:
+> ### The authorization function
+> This function receives 2 arguments:
+> 
+> 1. `Object` data A object containing data about the request that needs to be authorized.
+> 2. `Function` callback The callback function.
+> 
+> The data object contains the following information:
+> 
+> ```json
+> {
+>   query: uri.query || {} // a query string object from nodes url parse module
+> , header: req.headers    // the headers that where send with this request
+> , request: req           // reference to the full request object
+> , path: path             // the path of the request
+> , protocol: 1            // number indicating the Socket.IO protocol version
+> , transport: ''          // transport that was targeted to handle this request or undefined
+> , id: ''                 // session id or undefined
+> , static: false          // if this request was targeting a static file path
+> }
+> ```
+> 
+> The callback function accepts 2 arguments:
+> 
+> 1. `String` error If this argument exists the authorization will fail and a message will be added to the log
+> 2. `boolean` authorized Is the user authorized to establish a connection.
 
-1. `Object` data A object containing data about the request that needs to be authorized.
-2. `Function` callback The callback function.
-
-The data object contains the following information:
-
-```json
-{
-  query: uri.query || {} // a query string object from nodes url parse module
-, header: req.headers    // the headers that where send with this request
-, request: req           // reference to the full request object
-, path: path             // the path of the request
-, protocol: 1            // number indicating the Socket.IO protocol version
-, transport: ''          // transport that was targeted to handle this request or undefined
-, id: ''                 // session id or undefined
-, static: false          // if this request was targeting a static file path
-}
-```
-
-The callback function accepts 2 arguments:
-
-1. `String` error If this argument exists the authorization will fail and a message will be added to the log
-2. `boolean` authorized Is the user authorized to establish a connection.
+> ### The browser client handler function
+> 
+> This function receives 2 arguments:
+> 
+> 1. `HTTPRequest` req The request object
+> 2. `HTTPResponse` res The response object
+> 
+> The client handle should take care of all the handling of requests, this includes caching and error handling.
 
 ## Understanding the configure method
 
