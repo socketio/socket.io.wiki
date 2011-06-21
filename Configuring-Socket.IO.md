@@ -98,28 +98,27 @@ The following options can be configured.
 
 ## Understanding the configure method
 
-Socket.IO can be configured using the Express styled configuration methods. It supports the `configure` method that can take an optional `environment` flag and a callback function:
+The Socket.IO configuration method mimics the same behavior that you might know from the Express web framework. It allows you to configure Socket.IO based on `NODE_ENV` environment flags such as _production_ and _development_.
+
+When the `configure()` is called without an environment flag it will run in every environment. In side the configure function you can use the **set**, **enable** and **disable**. The example below will enable the flashsocket and etag for `production` and only allow websocket connection when developing.
 
 ```js
 var io = require('socket.io').listen(80);
 
-// regular configurations
-io.configure(function(){
- ..
-});
-
-// configuration for when the environment variable is set to development
-io.configure('development', function(){
-  ..
-});
-```
-
-Inside these configuration blocks you can enable, disable or set configuration values
-
-```js
-var io = require('socket.io').listen(80);
 io.configure('production', function(){
   io.enable('browser client etag');
   io.set('log level', 1);
+
+  io.set('transports', [
+    'websocket'
+  , 'flashsocket'
+  , 'htmlfile'
+  , 'xhr-polling'
+  , 'jsonp-polling'
+  ]);
+});
+
+io.configure('development', function(){
+  io.set('transports', ['websocket']);
 });
 ```
