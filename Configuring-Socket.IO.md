@@ -122,3 +122,22 @@ io.configure('development', function(){
   io.set('transports', ['websocket']);
 });
 ```
+
+## Advised production settings
+
+Socket.IO is configured to make the development process easier, thats why certain settings like `browser client etag` is set to false by default. This will, for example prevent caching on the socket.io.js file.
+
+The following options advised to be set in production:
+
+```js
+io.enable('browser client minification');  // send minified client
+io.enable('browser client etag');          // apply etag caching logic based on version number
+io.set('log level', 1);                    // reduce logging
+io.set('transports', [                     // enable all transports (optional if you want flashsocket)
+    'websocket'
+  , 'flashsocket'
+  , 'htmlfile'
+  , 'xhr-polling'
+  , 'jsonp-polling'
+]);
+```
