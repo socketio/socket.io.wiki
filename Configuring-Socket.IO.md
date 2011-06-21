@@ -61,8 +61,27 @@ The following options can be configured.
 * **browser client handler** defaults to `false`
  * A function that should serve all static handling, including socket.io.js et al.
 
+### authorization
+The authorization function receives 2 arguments
+1. `Object` data A object containing data about the request that needs to be authorized.
+2. `Function` callback The callback function, which uses error first argument handling.
 
-# Using the configure method
+The data object contains the following information:
+
+```json
+{
+  query: uri.query || {} // a query string object from nodes url parse module
+, header: req.headers    // the headers that where send with this request
+, request: req           // reference to the full request object
+, path: path             // the path of the request
+, protocol: 1            // number indicating the Socket.IO protocol version
+, transport: ''          // transport that was targeted to handle this request or undefined
+, id: ''                 // session id or undefined
+, static: false          // if this request was targeting a static file path
+}
+``` 
+
+## Understanding the configure method
 
 Socket.IO can be configured using the Express styled configuration methods. It supports the `configure` method that can take an optional `environment` flag and a callback function:
 
