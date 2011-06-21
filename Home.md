@@ -2,6 +2,7 @@
 
 * [Modules and Extensions](https://github.com/LearnBoost/Socket.IO-node/wiki/Modules-&-Extensions)
 * [Projects using Socket.IO](https://github.com/LearnBoost/Socket.IO-node/wiki/Projects-using-Socket.IO)
+* [Configuring Socket.IO](https://github.com/LearnBoost/Socket.IO-node/wiki/Configuring-Socket.IO)
 
 ### Articles and Recipes
 
