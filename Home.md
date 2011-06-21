@@ -7,6 +7,11 @@
 
 * [Nginx and Socket.IO](http://www.letseehere.com/reverse-proxy-web-sockets)
 
+### Presentations
+
+* [nodecamp.eu 2011](http://www.slideshare.net/3rdEden/socketio-8284496)
+* [nodeconf 2011](http://cl.ly/0B0C3f133K1m3j422n0K)
+
 ### In other languages
 
 * **Erlang**
