@@ -6,16 +6,22 @@ The following options can be configured.
 
 * **origins** defaults to `*:*`
   * The origins that are allowed to connect to the Socket.IO server.
+
 * **store** defaults to `MemoryStore`
   * A store instance that is used to for client storage logic. See [MemoryStore](https://github.com/LearnBoost/Socket.IO-node/blob/master/lib/stores/memory.js) for working implementation.
+
 * **logger** defaults to `Logger`
   * A logger instance that is used to output log information. See [Logger](https://github.com/LearnBoost/Socket.IO-node/blob/master/lib/logger.js) for working implementation.
+
 * **heartbeats** defaults to `true`
  * Should we use heartbeats to check the health of Socket.IO connections.
+
 * **resource** defaults to `/socket.io`
  * The begin point where Socket.IO starts looking for incoming connections. This should be the same between the client and the server.
+
 * **transports** defaults to `websocket, htmlfile, xhr-polling, jsonp-polling`
  * A array of allowed transport methods.
+
 * **authorization** defaults to `false`
  * A function that should be called
 
