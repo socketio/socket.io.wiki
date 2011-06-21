@@ -62,9 +62,10 @@ The following options can be configured.
  * A function that should serve all static handling, including socket.io.js et al.
 
 ### authorization
-The authorization function receives 2 arguments
+The authorization function receives 2 arguments:
+
 1. `Object` data A object containing data about the request that needs to be authorized.
-2. `Function` callback The callback function, which uses error first argument handling.
+2. `Function` callback The callback function.
 
 The data object contains the following information:
 
@@ -79,7 +80,12 @@ The data object contains the following information:
 , id: ''                 // session id or undefined
 , static: false          // if this request was targeting a static file path
 }
-``` 
+```
+
+The callback function accepts 2 arguments:
+
+1. `String` error If this argument exists the authorization will fail and a message will be added to the log
+2. `boolean` authorized Is the user authorized to establish a connection.
 
 ## Understanding the configure method
 
