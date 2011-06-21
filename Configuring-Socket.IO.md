@@ -23,7 +23,7 @@ The following options can be configured.
  * A array of allowed transport methods. The flashsocket transport is disabled by default, and can be enabled by setting the transports with the `flashsocket` option included.
 
 * **authorization** defaults to `false`
- * A function this called when the client is performing a handshake with the server.
+ * A function that is called when the client is performing a handshake with the server.
 
 * **log level** defaults to `3`
  * The amount of detail that the server should output to the logger.
@@ -45,6 +45,21 @@ The following options can be configured.
 
 * **flash policy port** defaults to `843`
  * By default the Adobe Flash Player will check port 843 on your server to see if flashsocket connections are allowed. Because the port number is below 843 you will need root privileges to bind to that port. Some users forward port 843 to a higher number so they don't have run the node instance as root.
+
+* **destroy upgrade** defaults to `true`
+ * Do we need to destroy non-socket.io upgrade requests.
+
+* **browser client** defaults to `true`
+ * Does Socket.IO need to serve the static resources like socket.io.js and WebSocketMain.swf etc.
+
+* **browser client minification** defaults to `false`
+ * Does Socket.IO need to send a minified build of socket.io.js.
+
+* **browser client etag** defaults to `false`
+ * Does Socket.IO need to send a ETag header for the static requests.
+
+* **browser client handler** defaults to `false`
+ * A function that should serve all static handling, including socket.io.js et al.
 
 
 # Using the configure method
