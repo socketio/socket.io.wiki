@@ -12,4 +12,4 @@
 * **Erlang**
   * [yrashk/socket.io-erlang](https://github.com/yrashk/socket.io-erlang)
 * **Java**
-  * [https://github.com/ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
+  * [ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
