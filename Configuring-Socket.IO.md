@@ -123,6 +123,13 @@ io.configure('development', function(){
 });
 ```
 
+### How do you set the NODE_ENV flag
+
+The following example will set the `NODE_ENV` flag to _production_.
+```
+NODE_ENV=production node app.js
+```
+
 ## Advised production settings
 
 Socket.IO is configured to make the development process easier, thats why certain settings like `browser client etag` is set to false by default. This will, for example prevent caching on the socket.io.js file.
