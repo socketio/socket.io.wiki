@@ -146,3 +146,10 @@ var sid = socket.sessionId;
 // v0.7.x
 var sid = socket.id;
 ```
+
+### Sending and emitting messages to a particular socket
+
+```js
+io.sockets.socket(< session id>).send('my message')
+io.sockets.socket(< session id>).emit('event name'[, arguments])
+```
