@@ -44,7 +44,7 @@ The following options can be configured.
  * Enable the flash policy server if the flashsocket transport is enabled.
 
 * **flash policy port** defaults to `843`
- * By default the Adobe Flash Player will check port 843 on your server to see if flashsocket connections are allowed. Because the port number is below 843 you will need root privileges to bind to that port. Some users forward port 843 to a higher number so they don't have run the node instance as root.
+ * By default the Adobe Flash Player will check port 843 on your server to see if flashsocket connections are allowed. Because the port number is below 1024 you will need root privileges to bind to that port. Some users forward port 843 to a higher number so they don't have run the node instance as root.
 
 * **destroy upgrade** defaults to `true`
  * Do we need to destroy non-socket.io upgrade requests.
