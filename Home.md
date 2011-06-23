@@ -3,6 +3,7 @@
 * [Modules and Extensions](https://github.com/LearnBoost/Socket.IO-node/wiki/Modules-&-Extensions)
 * [Projects using Socket.IO](https://github.com/LearnBoost/Socket.IO-node/wiki/Projects-using-Socket.IO)
 * [Configuring Socket.IO](https://github.com/LearnBoost/Socket.IO-node/wiki/Configuring-Socket.IO)
+* [Migrating 0.6.x to 0.7.x](https://github.com/LearnBoost/Socket.IO-node/wiki/Migrating-0.6-to-0.7)
 
 ### Articles and Recipes
 
