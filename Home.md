@@ -7,7 +7,7 @@
 
 ### FAQ
 
-* [How do I serve the client](https://github.com/LearnBoost/Socket.IO-node/wiki/How-do-I-serve-the-client)
+* [How do I serve the client?](https://github.com/LearnBoost/Socket.IO-node/wiki/How-do-I-serve-the-client)
 
 ### Articles and Recipes
 
