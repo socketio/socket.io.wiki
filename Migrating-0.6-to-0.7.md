@@ -10,7 +10,7 @@ In v0.7, load the client with:
 <script src="http:<uri:port>/socket.io/socket.io.js"></script>
 ```
 
-If your web app and socket.io are on the server server and port, you can simply do:
+If your web app and socket.io are on the same server and port, you can simply do:
 
 ```html
 <script src="/socket.io/socket.io.js"></script>
