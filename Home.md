@@ -8,6 +8,7 @@
 ### FAQ
 
 * [How do I serve the client?](https://github.com/LearnBoost/Socket.IO/wiki/How-do-I-serve-the-client)
+* [How does the Socket.IO protocol work](https://github.com/LearnBoost/socket.io-spec)
 
 ### Articles and Recipes
 
