@@ -1,6 +1,6 @@
 #Message flags
 
-Message flags are used to indicate how we should send the event or message to the user. These flags can be chained together without any particular order.
+Message flags are used to indicate how we should send the event or message to the user.
 
 ## Available flags
 
@@ -35,5 +35,16 @@ io.sockets.on('connection', function (socket) {
   setInterval(function () {
    socket.volatile.send("it's: " + new Date);
   }, 500);
+});
+```
+
+The message flags are chain-able and can be used together with other flags. And this can be done in any order that makes sense to you.
+
+```js
+var io = require('socket.io').listen(80);
+io.sockets.on('connection', function (socket) {
+  socket.broadcast.volatile.json.send({'foo':'bar'});
+  socket.volatile.broadcast.emit('ping', 'pong');
+  socket.json.broadcast.send([{foo:'bar'}, {'ping': 12}]);
 });
 ```
