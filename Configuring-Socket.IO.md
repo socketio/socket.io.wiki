@@ -8,10 +8,10 @@ The following options can be configured.
   * The origins that are allowed to connect to the Socket.IO server.
 
 * **store** defaults to `MemoryStore`
-  * A store instance that is used to for client storage logic. See [MemoryStore](https://github.com/LearnBoost/Socket.IO-node/blob/master/lib/stores/memory.js) for working implementation.
+  * A store instance that is used to for client storage logic. See [MemoryStore](https://github.com/LearnBoost/Socket.IO/blob/master/lib/stores/memory.js) for working implementation.
 
 * **logger** defaults to `Logger`
-  * A logger instance that is used to output log information. See [Logger](https://github.com/LearnBoost/Socket.IO-node/blob/master/lib/logger.js) for working implementation.
+  * A logger instance that is used to output log information. See [Logger](https://github.com/LearnBoost/Socket.IO/blob/master/lib/logger.js) for working implementation.
 
 * **heartbeats** defaults to `true`
  * Should we use heartbeats to check the health of Socket.IO connections.
