@@ -1,13 +1,13 @@
 ### Main Pages
 
-* [Modules and Extensions](https://github.com/LearnBoost/Socket.IO-node/wiki/Modules-&-Extensions)
-* [Projects using Socket.IO](https://github.com/LearnBoost/Socket.IO-node/wiki/Projects-using-Socket.IO)
-* [Migrating 0.6.x to 0.7.x](https://github.com/LearnBoost/Socket.IO-node/wiki/Migrating-0.6-to-0.7)
-* [Configuring Socket.IO](https://github.com/LearnBoost/Socket.IO-node/wiki/Configuring-Socket.IO)
+* [Modules and Extensions](https://github.com/LearnBoost/Socket.IO/wiki/Modules-&-Extensions)
+* [Projects using Socket.IO](https://github.com/LearnBoost/Socket.IO/wiki/Projects-using-Socket.IO)
+* [Migrating 0.6.x to 0.7.x](https://github.com/LearnBoost/Socket.IO/wiki/Migrating-0.6-to-0.7)
+* [Configuring Socket.IO](https://github.com/LearnBoost/Socket.IO/wiki/Configuring-Socket.IO)
 
 ### FAQ
 
-* [How do I serve the client?](https://github.com/LearnBoost/Socket.IO-node/wiki/How-do-I-serve-the-client)
+* [How do I serve the client?](https://github.com/LearnBoost/Socket.IO/wiki/How-do-I-serve-the-client)
 
 ### Articles and Recipes
 
