@@ -3,7 +3,7 @@ Socket.IO has support has for 2 different authorization functions. One is applie
 
 But before we dive deeper in to the different authorization methods, it might be wise to know a bit more about the handshaking process.
 
-## handshaking
+## Handshaking
 When a client wants to establish a connection with Socket.IO server it needs to a pass a handshaking step first. The handshaking is done by a XHR request or JSONP request if it the server communication is cross domain. During this handshaking step Socket.IO will capture the headers and other pieces of data from the request to generate a `handshakeData` object. This is done for two reasons:
 
 1.  During authorization you might want to inspect the headers or ip address of the connecting client and base your authorization decision on that.
