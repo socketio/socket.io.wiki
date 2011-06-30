@@ -23,7 +23,7 @@ The following options can be configured.
  * A array of allowed transport methods. The flashsocket transport is disabled by default, and can be enabled by setting the transports with the `flashsocket` option included.
 
 * **authorization** defaults to `false`
- * A function that is called when the client is performing a handshake with the server.
+ * Global authorization for Socket.IO access, this is called when the initial handshake is performed with the server.
 
 * **log level** defaults to `3`
  * The amount of detail that the server should output to the logger.
