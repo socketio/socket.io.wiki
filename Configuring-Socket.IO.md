@@ -71,16 +71,15 @@ The following options can be configured.
 > 
 > ```json
 > {
->   query: uri.query || {} // a query string object from nodes url parse module
-> , header: req.headers    // the headers that where send with this request
-> , request: req           // reference to the full request object
-> , path: path             // the path of the request
-> , protocol: 1            // number indicating the Socket.IO protocol version
-> , transport: ''          // transport that was targeted to handle this request or undefined
-> , id: ''                 // session id or undefined
-> , static: false          // if this request was targeting a static file path
+> , headers: req.headers      // the headers that where send with this request
+> , time: (new Date) +''      // the path of the request
+> , address: socket.address() // location and port object
+> , xdomain: !!headers.origin // was it a cross domain request
+> , secure: socket.secure     // https connection?
 > }
 > ```
+>
+> The `address` is the result of [socket.address()](http://nodejs.org/docs/v0.4.8/api/all.html#socket.address)
 > 
 > The callback function accepts 2 arguments:
 > 
