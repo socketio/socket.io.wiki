@@ -1,6 +1,6 @@
 #Message flags
 
-Message flags are used to indicate how we should send the event or message to the user.
+Message flags are used to indicate how Socket.IO should send the event or message to the connected client.
 
 ## Available flags
 
