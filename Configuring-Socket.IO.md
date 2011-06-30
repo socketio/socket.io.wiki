@@ -72,7 +72,7 @@ The following options can be configured.
 > ```json
 > {
 > , headers: req.headers      // the headers that where send with this request
-> , time: (new Date) +''      // the path of the request
+> , time: (new Date) +''      // date time of the connection
 > , address: socket.address() // location and port object
 > , xdomain: !!headers.origin // was it a cross domain request
 > , secure: socket.secure     // https connection?
