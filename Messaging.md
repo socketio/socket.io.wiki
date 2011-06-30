@@ -7,7 +7,7 @@ Message flags allow Socket.IO to process messages or events differently, these f
 The using message flags is not required but they can simplify the development process of your application by doing all the hard work for you. The following flags are available on the server side: 
 
 ### .broadcast
-Sends the message or event to every connected user in the current namespace namespace, except to your self.
+Sends the message or event to every connected user in the current namespace, except to your self.
 
 ```js
 var io = require('socket.io').listen(80);
