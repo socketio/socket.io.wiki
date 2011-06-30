@@ -1,5 +1,5 @@
 # Messaging
-Sending messages is one of the most importent aspects of working with Socket.IO.
+Sending messages is one of the most important aspects of working with Socket.IO.
 
 ## Message flags
 Message flags allow Socket.IO to process messages or events differently, these flags allows you to configure how the messages should be send or emitted to the client. This allows you to write flexible and agile messaging system on top Socket.IO.
