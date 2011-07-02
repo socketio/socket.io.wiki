@@ -41,10 +41,13 @@ The `handshakeData` object contains the following information:
 The `address` is the result of
 [socket.address()](http://nodejs.org/docs/v0.4.8/api/all.html#socket.address)
 
-After we stored all information we check if a global authorization function has
+After we fetched all information we check if a global authorization function has
 been configured. If this is the case we pass it in authorization function the
 handshakeData object and a callback function. When the callback is called, we
-decide if we need return connection details or deny it.
+store the handshakeData internally so it can later be accessed during the
+`connection` event through the `socket.handshake` property. Based on the
+response of the callback we are going to either send a 403, 500 or a 200
+success response.
 
 #Global authorization
 Global authorization is enabled by setting the `authorization` configuration
@@ -61,10 +64,43 @@ io.configure(function (){
 In side the authorization function above you receive 2 arguments
 
 1.  handshakeData, the handshakeData object that we generated during
-    handshaking
+    handshaking.
 2.  callback, as handshakes might require database look-ups. It requires 2
     arguments, `error` which can be undefined or a String in case of the error
     and `authorized` a Boolean indicating if the client is authorized.
 
 Sending an error or setting the authorized argument to false both result in not
 allowing the client to connect to the server.
+
+Because the `handshakeData` is stored **after** the authorization you can
+actually add or remove data from this object.
+
+```js
+io.configure(function (){
+  io.set('authorization', function (handshakeData, callback) {
+    // findDatabyip is an async example function
+    findDatabyIP(handshakeData.ip, function (err, data) {
+      if (err) return callback(err);
+
+      if (data.authorized) {
+        handshakeData.foo = 'bar';
+        for(var prop in data) handshakeData[prop] = data[data];
+        callback(null, true);
+      } else {
+        callback(null, false);
+      }
+    }) 
+  });
+});
+```
+
+You can now access stored during the connection event:
+
+```js
+var io = require('socket.io').listen(80);
+
+io.sockets.on('connection', function (socket) {
+  console.log(socket.handshake.foo == true); // writes `true`
+});
+```
+
