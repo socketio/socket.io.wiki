@@ -96,7 +96,16 @@ io.configure(function (){
 });
 ```
 
-You can now access stored during the connection event:
+One small note, global and namespace based authorization share the same
+handshakeData object, so if you remove the headers or other important
+information from the handshakeData object, you wont be able to access them
+inside the namespace authentication. But also any data you add to the object
+will be available during the namespace authorization.
+
+Not only the namespace has access to the `handshakeData` but also the connected
+socket. So any data your store during the handshake can be accessed during the
+`connection` event of a namespace by accessing the `socket.handshake` property
+as illustrated below:
 
 ```js
 io.sockets.on('connection', function (socket) {
@@ -106,3 +115,23 @@ io.sockets.on('connection', function (socket) {
 ```
 
 #Namespace authorization
+Authorization can also be per namespace, this might give you more flexiblity
+for example you might have namespace for public usage such as chatbox and have
+extra support chatbox for registered members.
+
+All the namespaces come with `authorization` method. This chainable method can
+be used register a authorization method for the namespace. The function's
+arguments are identical to the global authorization function.
+
+```js
+var io = require('socket.io').listen(80);
+
+io.sockets.of('/private').authorization(function (handshakeData, callback) {
+  console.dir(handshakeData);
+  handshakeData.foo = 'baz';
+  callback(null, true);
+}).connection(function (socket) {
+  console.dir(socket.handshake.foo);
+});
+```
+
