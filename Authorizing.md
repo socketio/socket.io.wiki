@@ -114,6 +114,27 @@ io.sockets.on('connection', function (socket) {
 });
 ```
 
+##How does the client handle the global authorization
+When the authorization fails on the client side your can listen for the `error`
+event on the socket. You can also listen for that on the namespace, but there
+more error messages emitted there that could be related to errors in your
+namespace and not to the connection of socket.
+
+For successfull connections you can just keep listening for the `connect`
+event.
+
+```js
+var sio = io.connect();
+
+sio.socket.on('error', function (reason){
+  console.error('Unable to connect Socket.IO', reason);
+});
+
+sio.on('connect', function (){
+  console.info('successfully established a working connection \o/');
+});
+```
+
 #Namespace authorization
 Authorization can also be per namespace, this might give you more flexiblity
 for example you might have namespace for public usage such as chatbox and have
@@ -126,7 +147,7 @@ arguments are identical to the global authorization function.
 ```js
 var io = require('socket.io').listen(80);
 
-io.sockets.of('/private').authorization(function (handshakeData, callback) {
+io.of('/private').authorization(function (handshakeData, callback) {
   console.dir(handshakeData);
   handshakeData.foo = 'baz';
   callback(null, true);
@@ -134,4 +155,3 @@ io.sockets.of('/private').authorization(function (handshakeData, callback) {
   console.dir(socket.handshake.foo);
 });
 ```
-
