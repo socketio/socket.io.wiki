@@ -1,15 +1,32 @@
 # Authorization
-Socket.IO has support has for 2 different authorization functions. One is applied globally during the handshaking / initialization process and the other can be applied on different namespaces. Global and namespace based authorization can be used together or separately from each other. The only thing they share is the same handshakeData object.
+Socket.IO has support has for 2 different authorization methods. Authorization
+can be applied globally which will be done during the initialization /
+handshaking process or it can be done per namespace.
 
-But before we dive deeper in to the different authorization methods, it might be wise to know a bit more about the handshaking process.
+Global authorization can be used together together or independent from each
+other. The only thing they have in common is the `handshakeData` object. The
+data object is generated with the request data from the handshake. So to have a
+better understanding of how to work with authorization you first need to
+understand the handshaking process.
 
 ## Handshaking
-When a client wants to establish a connection with Socket.IO server it needs to a pass a handshaking step first. The handshaking is done by a XHR request or JSONP request if it the server communication is cross domain. During this handshaking step Socket.IO will capture the headers and other pieces of data from the request to generate a `handshakeData` object. This is done for two reasons:
+When a client wants to establish a persistent real time connection with the
+Socket.IO server it needs to start a handshaking processing. The handshake is
+initiated with either a XHR request or JSONP request (for cross domain
+requests).
 
-1.  During authorization you might want to inspect the headers or ip address of the connecting client and base your authorization decision on that.
-2.  Not all transports send headers when they establish a connection with the Socket.IO server, so we store the `handshakeData` internally so you can still access it after the user passed the handshake. For example you can reuse this data to read out cookies from the headers and initiate the Express sessions for socket connections.
+When the server receives a connection it will start gathering data from the
+request that might be needed later this is done for two reasons:
 
-The handshakeData object contains the following information:
+1.  Users might want authorize the clients based on information from the
+    headers or IP address.
+2.  Not all transports sends headers when they attempt to establish a real time
+    connection with the server, so we store the handshake data internally so we
+    are sure users can re-use this data again for when the client is connect.
+    For example you might want to read out the session id from the cookie
+    headers and initialize the Express session for the connected socket.
+
+The `handshakeData` object contains the following information:
 
 ```json
 {
@@ -21,4 +38,33 @@ The handshakeData object contains the following information:
 }
 ```
 
-The `address` is the result of [socket.address()](http://nodejs.org/docs/v0.4.8/api/all.html#socket.address).
+The `address` is the result of
+[socket.address()](http://nodejs.org/docs/v0.4.8/api/all.html#socket.address)
+
+After we stored all information we check if a global authorization function has
+been configured. If this is the case we pass it in authorization function the
+handshakeData object and a callback function. When the callback is called, we
+decide if we need return connection details or deny it.
+
+#Global authorization
+Global authorization is enabled by setting the `authorization` configuration
+method.
+
+```js
+io.configure(function (){
+  io.set('authorization', function (handshakeData, callback) {
+    callback(null, true); // error first callback style 
+  });
+});
+```
+
+In side the authorization function above you receive 2 arguments
+
+1.  handshakeData, the handshakeData object that we generated during
+    handshaking
+2.  callback, as handshakes might require database look-ups. It requires 2
+    arguments, `error` which can be undefined or a String in case of the error
+    and `authorized` a Boolean indicating if the client is authorized.
+
+Sending an error or setting the authorized argument to false both result in not
+allowing the client to connect to the server.
