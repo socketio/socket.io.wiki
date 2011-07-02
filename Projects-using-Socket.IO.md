@@ -1,1 +1,3 @@
 This is a list of open source projects that leverage Socket.IO. This is exclusively for apps and plugins that are ready-to-use (eg: a chat program).
+
+www.meetbymaps.com - Mixes facebook and google maps to create a geolocated social network.Chat between users and other services.
