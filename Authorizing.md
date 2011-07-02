@@ -76,10 +76,12 @@ Because the `handshakeData` is stored **after** the authorization you can
 actually add or remove data from this object.
 
 ```js
+var io = require('socket.io').listen(80);
+
 io.configure(function (){
   io.set('authorization', function (handshakeData, callback) {
     // findDatabyip is an async example function
-    findDatabyIP(handshakeData.ip, function (err, data) {
+    findDatabyIP(handshakeData.address.address, function (err, data) {
       if (err) return callback(err);
 
       if (data.authorized) {
@@ -97,10 +99,10 @@ io.configure(function (){
 You can now access stored during the connection event:
 
 ```js
-var io = require('socket.io').listen(80);
-
 io.sockets.on('connection', function (socket) {
   console.log(socket.handshake.foo == true); // writes `true`
+  console.log(socket.handshake.address.address); // writes 127.0.0.1
 });
 ```
 
+#Namespace authorization
