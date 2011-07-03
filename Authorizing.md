@@ -1,4 +1,4 @@
-# Authorization
+# Authorization and handshaking
 Socket.IO has support has for 2 different authorization methods. Authorization
 can be applied globally which will be done during the initialization /
 handshaking process or it can be done per namespace.
@@ -30,11 +30,11 @@ The `handshakeData` object contains the following information:
 
 ```json
 {
- , headers: req.headers      // the headers that where send with this request
- , time: (new Date) +''      // date time of the connection
- , address: socket.address() // location and port object
- , xdomain: !!headers.origin // was it a cross domain request
- , secure: socket.secure     // https connection?
+ , headers: req.headers       // <Object> the headers of the request 
+ , time: (new Date) +''       // <String> date time of the connection
+ , address: socket.address()  // <Object> remoteAddress and remotePort object
+ , xdomain: !!headers.origin  // <Boolean> was it a cross domain request?
+ , secure: socket.secure      // <Boolean> https connection
 }
 ```
 
@@ -123,6 +123,8 @@ namespace and not to the connection of socket.
 For successfull connections you can just keep listening for the `connect`
 event.
 
+###Example
+
 ```js
 var sio = io.connect();
 
@@ -154,4 +156,25 @@ io.of('/private').authorization(function (handshakeData, callback) {
 }).connection(function (socket) {
   console.dir(socket.handshake.foo);
 });
+```
+
+##How the client handle the namespace authorization
+Failed authorizations are handled a bit differently than global authorization
+requests. Instead of emitting an `error` event we emit a `connect_failed`
+event. But when the authorization passes the `connect` event will be emitted
+like you would expect.
+
+###Example
+
+```js
+var sio = io.connect()
+  , socket = sio.socket;
+
+socket.of('/example')
+  .on('connect_failed', function (reason) {
+    console.error('unable to connect to namespace', reason);
+  })
+  .on('connect', function () {
+    console.info('sucessfully established a connection with the namespace');
+  });
 ```
