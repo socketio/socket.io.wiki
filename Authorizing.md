@@ -1,5 +1,5 @@
 # Authorization and handshaking
-Socket.IO has support has for 2 different authorization methods. Authorization
+Socket.IO has support for 2 different authorization methods. Authorization
 can be applied globally which will be done during the initialization /
 handshaking process or it can be done per namespace.
 
