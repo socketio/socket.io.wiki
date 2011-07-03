@@ -23,7 +23,7 @@ The following options can be configured.
  * A array of allowed transport methods. The flashsocket transport is disabled by default, and can be enabled by setting the transports with the `flashsocket` option included.
 
 * **authorization** defaults to `false`
- * Global authorization for Socket.IO access, this is called when the initial handshake is performed with the server.
+ * Global authorization for Socket.IO access, this is called when the initial handshake is performed with the server. See [Authorization and handshaking](https://github.com/LearnBoost/socket.io/wiki/Authorizing) for detailed information.
 
 * **log level** defaults to `3`
  * The amount of detail that the server should output to the logger.
@@ -60,31 +60,6 @@ The following options can be configured.
 
 * **browser client handler** defaults to `false`
  * A function that should serve all static handling, including socket.io.js et al.
-
-> ### The authorization function
-> This function receives 2 arguments:
-> 
-> 1. `Object` data A object containing data about the request that needs to be authorized.
-> 2. `Function` callback The callback function.
-> 
-> The data object contains the following information:
-> 
-> ```json
-> {
-> , headers: req.headers      // the headers that where send with this request
-> , time: (new Date) +''      // date time of the connection
-> , address: socket.address() // location and port object
-> , xdomain: !!headers.origin // was it a cross domain request
-> , secure: socket.secure     // https connection?
-> }
-> ```
->
-> The `address` is the result of [socket.address()](http://nodejs.org/docs/v0.4.8/api/all.html#socket.address)
-> 
-> The callback function accepts 2 arguments:
-> 
-> 1. `String` error If this argument exists the authorization will fail and a message will be added to the log
-> 2. `boolean` authorized Is the user authorized to establish a connection.
 
 > ### The browser client handler function
 > 
