@@ -120,7 +120,7 @@ event on the socket. You can also listen for that on the namespace, but there
 more error messages emitted there that could be related to errors in your
 namespace and not to the connection of socket.
 
-For successfull connections you can just keep listening for the `connect`
+For successful connections you can just keep listening for the `connect`
 event.
 
 ###Example
@@ -138,9 +138,9 @@ sio.on('connect', function (){
 ```
 
 #Namespace authorization
-Authorization can also be per namespace, this might give you more flexiblity
-for example you might have namespace for public usage such as chatbox and have
-extra support chatbox for registered members.
+Authorization can also be per namespace, this might give you more flexibility
+for example you might have namespace for public usage such as chat box and have
+extra support chat box for registered members.
 
 All the namespaces come with `authorization` method. This chainable method can
 be used register a authorization method for the namespace. The function's
