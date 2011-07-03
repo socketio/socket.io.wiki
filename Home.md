@@ -4,6 +4,7 @@
 * [Projects using Socket.IO](https://github.com/LearnBoost/Socket.IO/wiki/Projects-using-Socket.IO)
 * [Migrating 0.6.x to 0.7.x](https://github.com/LearnBoost/Socket.IO/wiki/Migrating-0.6-to-0.7)
 * [Configuring Socket.IO](https://github.com/LearnBoost/Socket.IO/wiki/Configuring-Socket.IO)
+* [Authorization and handshaking](https://github.com/LearnBoost/socket.io/wiki/Authorizing)
 
 ### FAQ
 
