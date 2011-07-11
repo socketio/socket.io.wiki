@@ -149,11 +149,13 @@ var sid = socket.id;
 
 ### sending messages to a client
 
+```js
 // v0.6.x
 socket.clients[sid].send({ a: 'b' });
 
 // v0.7.x
 socket.sockets.sockets[sid].json.send({ a: 'b' });
+```
 
 ### Sending and emitting messages to a particular socket
 
