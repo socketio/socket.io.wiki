@@ -29,10 +29,10 @@ The following options can be configured.
  * The amount of detail that the server should output to the logger.
 
 * **close timeout** defaults to `25` seconds
- * The timeout for the client, when it closes the connection it still X amounts of seconds to do re open of the connection. This value is send to the client after a successful handshake.
+ * The timeout for the client, when it closes the connection it still X amounts of seconds to do re open of the connection. This value is sent to the client after a successful handshake.
 
 * **heartbeat timeout** defaults to `15` seconds
- * The timeout for the client when it should send a new heart beat to the server. This value is send to the client after a successful handshake.
+ * The timeout for the client when it should send a new heart beat to the server. This value is sent to the client after a successful handshake.
 
 * **heartbeat interval** defaults to `20` seconds
  * The timeout for the server, we should receive a heartbeat from the client within this interval. This should be greater than the `heartbeat timeout`.
