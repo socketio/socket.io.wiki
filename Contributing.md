@@ -82,4 +82,6 @@ To run the builder tests.
 make test-acceptance
 ```
 
-To start the acceptance tests, you can than you can visit [http://localhost:3000/](http://localhost:3000) to run the test-acceptance in your browser.
+To start the acceptance tests, you can than you can visit [http://localhost:3000/](http://localhost:3000) to run the test-acceptance in your browser. When all tests passes, it might be smart to add another test to the acceptance test to make sure that we won't break it in future updates.
+
+When you add a new test you need to modify the `/suppport/testrunner/app.js` by adding a new `server` instance with the name of the tests. But you also need to add the same test name to the `/test/socket.test.js` so we assign that test to the correct server.
