@@ -20,11 +20,22 @@ There are different ways of contributing to the Socket.IO project.
 
 If you have found a issue you can report it in our issue trackers, for server related issues you can report them at [socket.io/issues](https://github.com/LearnBoost/socket.io/issues) and the client bugs can be reported at [socket-io-client/issues](https://github.com/LearnBoost/socket.io-client/issues).
 
-### Socket.IO
 A good bug report should contain the following information. This will help us with finding and fixing the bug. When you report a bug always make sure it's reproducible with the latest stable version of Socket.IO. And if it's not reported before (there is a search box above the issues list).
 
-1. A description of the bug
+### Socket.IO help full information
+
+1. Description of the bug.
 2. Create a reproducible or failing test case (preferred) or write down the steps.
 3. Make sure you test or steps only includes Socket.IO related code and does not depend on third party modules.
 4. Report the Node.js version
 5. If the bug is related to a transport method make sure that you tell us which transport method should be used.
+6. Are you using Socket.IO cross port / cross domain.
+
+### Socket.IO Client
+
+1. Description of the bug.
+2. Create a reproducible or failing test case (preferred) or write down the steps.
+3. Make sure you test or steps only includes Socket.IO related code and does not depend on third party client code.
+4. Report the browser version, operating system, service packs.
+5. If the bug is related to a transport method make sure that you tell us which transport method should be used.
+6. Are you using Socket.IO cross port / cross domain.
