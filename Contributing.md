@@ -71,3 +71,15 @@ This will run the unit test suite to confirm that your patch didn't break any ex
 There are 2 different tests on in the Socket.IO client, we have acceptance tests and a basic builder test. The builder test will test for leaking globals and makes sure that the files can still be build properly without any issues.
 
 The acceptance tests contains unit tests for the different modules and integration tests, where we run the Socket.IO client against the Socket.IO server instance. This test should pass on all of the supported browsers.
+
+```
+make test
+```
+
+To run the builder tests.
+
+```
+make test-acceptance
+```
+
+To start the acceptance tests, you can than you can visit [http://localhost:3000/](http://localhost:3000) to run the test-acceptance in your browser.
