@@ -102,5 +102,4 @@ When you are working on the Socket.IO source code it would be wise to follow our
 * Use single quotes instead of double quotes.
 * Don't extend native prototypes.
 
-There are probably a few more things here and there, so just checkout the style of the document you are working to see how it's styled.
-* **No CoffeeScript**
+There are probably a few more things here and there, so just checkout the style of the document you are working to see how it's styled. Oh **No CoffeeScript**.
