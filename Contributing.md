@@ -85,3 +85,19 @@ make test-acceptance
 To start the acceptance tests, you can than you can visit [http://localhost:3000/](http://localhost:3000) to run the test-acceptance in your browser. When all tests passes, it might be smart to add another test to the acceptance test to make sure that we won't break it in future updates.
 
 When you add a new test you need to modify the `/suppport/testrunner/app.js` by adding a new `server` instance with the name of the tests. But you also need to add the same test name to the `/test/socket.test.js` so we assign that test to the correct server.
+
+### Style guide
+
+When you are working on the Socket.IO source code it would be wise to follow our code style guide.
+
+* When indenting the code use spaces instead of tabs. The indent should be 2 spaces.
+* The maximum length of one line of code should be limited to 85 chars.
+* All functions should be documented with the JSDoc syntax, with one blank line above and under the comment block.
+* Place variables where they make sense, if you define allot them use a comma first style.
+* Line breaks should not be indented.
+* Use the dot notation to access properties in an object, except for variables and breaking properties.
+* Arrays and objects should be defined using object literals.
+* The keys in objects should be defined without quotes, unless it's a keyword.
+* Use single quotes instead of double quotes.
+* Don't extend native prototypes.
+* **no coffeescript**
