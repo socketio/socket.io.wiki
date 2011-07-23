@@ -88,7 +88,7 @@ When you add a new test you need to modify the `/suppport/testrunner/app.js` by 
 
 ### Style guide
 
-When you are working on the Socket.IO source code it would be wise to follow our code style guide.
+When you are working on the Socket.IO source code it would be wise to follow our code style guide. Here is a small summary of code styles that we are currently using Socket.IO, following these will make it more likely that your pull request will be accepted:
 
 * When indenting the code use spaces instead of tabs. The indent should be 2 spaces.
 * The maximum length of one line of code should be limited to 85 chars.
@@ -98,6 +98,9 @@ When you are working on the Socket.IO source code it would be wise to follow our
 * Use the dot notation to access properties in an object, except for variables and breaking properties.
 * Arrays and objects should be defined using object literals.
 * The keys in objects should be defined without quotes, unless it's a keyword.
+* If a object definitions spans multiple lines the first key should indented with 4 spaces and the rest of keys should use a comma first style.
 * Use single quotes instead of double quotes.
 * Don't extend native prototypes.
-* **no coffeescript**
+
+There are probably a few more things here and there, so just checkout the style of the document you are working to see how it's styled.
+* **No CoffeeScript**
