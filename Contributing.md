@@ -7,7 +7,7 @@ Contributing is the best way to improve a open source project and Github makes i
 1. [The Socket.IO server for Node.js](https://github.com/LearnBoost/socket.io)
 2. [The Socket.IO client for browsers](https://github.com/LearnBoost/socket.io-client)
 
-The Socket.IO server and the Socket.IO client communicate with each other using the [Socket.IO protocol specification](https://github.com/LearnBoost/socket.io-spec) which is a light weight way of instructions over the established connection.
+The Socket.IO server and the Socket.IO client communicate with each other using the [Socket.IO protocol specification](https://github.com/LearnBoost/socket.io-spec) which is a light weight way of sending instructions over the established connection.
 
 There are different ways of contributing to the Socket.IO project.
 
@@ -15,7 +15,7 @@ There are different ways of contributing to the Socket.IO project.
 2. Create patches for the reported bugs
 3. Improve the performance, memory usage etc.
 4. Write wiki pages, like this one.
-5. Helping people to get started with Socket.IO and hang out in our irc channel (irc.freenode.net #socket.io).
+5. Helping people to get started with Socket.IO and hang out in our IRC channel (irc.freenode.net #socket.io).
 
 ## Reporting
 
@@ -45,7 +45,7 @@ A good bug report should contain the following information. This will help us wi
 
 The best way to create patches or improve the code is to fork the project on Github (see [forking](http://help.github.com/fork-a-repo/)).
 
-Than the best way to create a patch is to create a new branch in your repo where you make the changes. This allows you to create different pull requests for different issues:
+Than the best way to create a patch is to create a new branch in your repository where you make the changes. This allows you to create different pull requests for different issues:
 
 ```
 git branch <branchname>
