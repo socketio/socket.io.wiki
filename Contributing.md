@@ -39,3 +39,32 @@ A good bug report should contain the following information. This will help us wi
 4. Report the browser version, operating system, service packs.
 5. If the bug is related to a transport method make sure that you tell us which transport method should be used.
 6. Are you using Socket.IO cross port / cross domain.
+
+## Forking the code
+
+The best way to create patches or improve the code is to fork the project on Github (see [forking](http://help.github.com/fork-a-repo/)).
+
+Than the best way to create a patch is to create a new branch in your repo where you make the changes. This allows you to create different pull requests for different issues:
+
+```
+git branch <branchname>
+git checkout <branchname>
+```
+
+Where `<branchname>` is the name of the branch your creating. I usually name it `bug/000` so I know that the branch is used to fix a bug for issue #000.
+
+Once you have created the a patch for the issue you should always run the test suite. There are [Makefiles](http://en.wikipedia.org/wiki/Make_(software)) in the root of the repositories.
+
+### Running tests for Socket.IO
+
+Currently the tests for Socket.IO requires you to have [Redis](http://redis.io) installed and running on the default port.
+
+```
+make test
+```
+
+This will run the unit test suite to confirm that your patch didn't break any existing functionality. When this all passes it might be smart idea to add a test against the bug you just patched to prevent it from breaking in the future. Adding tests are pretty straight forward, you can take a look at the existing test suites to see how they work. The tests are separated by the different modules and transports that Socket.IO uses.
+
+### Running the tests for Socket.IO client
+
+There are 2 tests for the Socket.IO client. 
