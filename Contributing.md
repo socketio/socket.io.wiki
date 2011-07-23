@@ -103,3 +103,17 @@ When you are working on the Socket.IO source code it would be wise to follow our
 * Don't extend native prototypes.
 
 There are probably a few more things here and there, so just checkout the style of the document you are working to see how it's styled. Oh **No CoffeeScript**.
+
+## Wiki
+
+Creating new wiki's or updating existing wiki's is a great way to contribute to Socket.IO. There is no such thing as to much documentation. Working on wiki's is allot easier than forking a repository as you can just get started directly by pressing the `edit page` button at the top of a page.
+
+There enough subjects to be covered:
+
+* Client side api's
+* Server side api's
+* Best practices
+* Tips and tricks
+* Configuration options
+* Plugins / extending socket.io
+* etc.
