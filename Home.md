@@ -38,3 +38,5 @@
   * [gevent-socketio](https://bitbucket.org/Jeffrey/gevent-socketio)
 * **Ruby**
   * [markjeee/Socket.IO-rack](https://github.com/markjeee/Socket.IO-rack)
+* **Flash**
+  * [simb/FlashSocket.IO](https://github.com/simb/FlashSocket.IO)
