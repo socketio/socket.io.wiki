@@ -16,6 +16,7 @@
 
 * [Nginx and Socket.IO](http://www.letseehere.com/reverse-proxy-web-sockets)
 * [HAProxy and Socket.IO](http://stackoverflow.com/questions/4360221/haproxy-websocket-disconnection/4737648#4737648)
+* [Socket.IO Express and Sessions](http://www.danielbaulig.de/socket-ioexpress/)
 
 ### Presentations and slides
 
