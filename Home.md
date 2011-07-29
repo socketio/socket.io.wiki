@@ -30,6 +30,7 @@
   * [yrashk/socket.io-erlang](https://github.com/yrashk/socket.io-erlang)
 * **Java**
   * [ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
+  *[clwillingham/java-socket.io.client](https://github.com/clwillingham/java-socket.io.client)
 * **Perl**
   * [vti/pocketio](https://github.com/vti/pocketio)
 * **Go**
