@@ -154,7 +154,7 @@ var sid = socket.id;
 socket.clients[sid].send({ a: 'b' });
 
 // v0.7.x
-socket.sockets.sockets[sid].json.send({ a: 'b' });
+io.sockets.sockets[sid].json.send({ a: 'b' });
 ```
 
 ### Sending and emitting messages to a particular socket
