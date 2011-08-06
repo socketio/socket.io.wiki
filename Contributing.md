@@ -58,7 +58,7 @@ Once you have created the a patch for the issue you should always run the test s
 
 ### Running tests for Socket.IO
 
-Currently the tests for Socket.IO requires you to have [Redis](http://redis.io) installed and running on the default port.
+Currently the tests for Socket.IO requires you to have [Redis](http://redis.io) installed and running on the default port. This is needed to test the upcoming RedisStore backend for Socket.IO
 
 ```
 make test
