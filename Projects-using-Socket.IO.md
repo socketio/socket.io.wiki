@@ -5,3 +5,4 @@ This is a list of open source projects that leverage Socket.IO. This is exclusiv
 * [Etherpad Lite](https://github.com/pita/etherpad-lite) A much leighter Etherpad based on node.js
 * [Blaggart](http://beta.blaggart.com) Real-time pixel graffiti on an infinite canvas.
 * [ShareJS](https://github.com/josephg/ShareJS) A library for making realtime collaborative web apps
+* [ASLville](http://aslville.com) A web application for chatting with pseudo-random strangers.
