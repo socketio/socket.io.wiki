@@ -1,14 +1,14 @@
 Socket.io may or may not work with Nginx out-of-the-box. Most approaches tries to make Nginx open a proxy connection to Socket.io, which fails on Nginx 1.0 because it does not support proxying of HTTP/1.1 connections.
 
-Socket.io and Nginx 1.0
------------------------
+Socket.io and Nginx 1.0 (recommended)
+-------------------------------------
 
 Jonathan Leppert has an article on how to use the Nginx `tcp_proxy` module to work with Socket.io. 
 
 * http://www.letseehere.com/reverse-proxy-web-sockets
 
-Socket.io and Nginx 1.1 (recommended)
--------------------------------------
+Socket.io and Nginx 1.1
+-----------------------
 
 The unstable branch, Nginx 1.1, has support for proxying HTTP/1.1 connections. Simply use `proxy_pass`.
 
