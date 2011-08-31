@@ -3,12 +3,14 @@ Socket.io may or may not work with Nginx out-of-the-box. Most approaches tries t
 Socket.io and Nginx 1.0
 -----------------------
 
-Jonathan Leppert has an article on how to use the Nginx `tcp_proxy` module to work with Socket.io. http://www.letseehere.com/reverse-proxy-web-sockets
+Jonathan Leppert has an article on how to use the Nginx `tcp_proxy` module to work with Socket.io. 
+
+* http://www.letseehere.com/reverse-proxy-web-sockets
 
 Socket.io and Nginx 1.1 (recommended)
 -------------------------------------
 
-The unstable branch, Nginx 1.1 has support for proxying HTTP/1.1 connections. Simply use `proxy_pass`.
+The unstable branch, Nginx 1.1, has support for proxying HTTP/1.1 connections. Simply use `proxy_pass`.
 
 ``` nginx
 server {
@@ -20,8 +22,9 @@ server {
 }
 ```
 
-To install Nginx 1.1 in most systems, you will probably need to compile it from source. Information on how to do this is available from the Nginx website. http://wiki.nginx.org/Install#Source_Releases
+To install Nginx 1.1 in most systems, you will probably need to compile it from source. Information on how to do this is available from the Nginx website.
 
+* http://wiki.nginx.org/Install#Source_Releases
 
 Socket.io and Phusion Passenger 3 + Nginx
 -----------------------------------------
