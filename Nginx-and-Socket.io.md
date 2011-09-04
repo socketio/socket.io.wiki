@@ -3,7 +3,9 @@ Socket.io may or may not work with Nginx out-of-the-box. Most approaches tries t
 Socket.io and Nginx 1.0 (recommended)
 -------------------------------------
 
-Jonathan Leppert has an article on how to use the Nginx `tcp_proxy` module to work with Socket.io. 
+Jonathan Leppert has an article on how to use the Nginx `tcp_proxy` module to work with Socket.io.
+
+(dead link)
 
 * http://www.letseehere.com/reverse-proxy-web-sockets
 
