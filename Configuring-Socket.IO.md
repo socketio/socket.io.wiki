@@ -1,6 +1,6 @@
 # Configuring Socket.IO
 
-Socket.IO can be configured in the same fasion as you would do with your Express application. It allows the usage of **configure**, **set**, **enable** and **disable**.
+Socket.IO can be configured in the same fashion as you would do with your Express application. It allows the usage of **configure**, **set**, **enable** and **disable**.
 
 The following options can be configured.
 
