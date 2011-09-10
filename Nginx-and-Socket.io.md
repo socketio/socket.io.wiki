@@ -5,8 +5,6 @@ Socket.io and Nginx 1.0 (recommended)
 
 Jonathan Leppert has an article on how to use the Nginx `tcp_proxy` module to work with Socket.io.
 
-(dead link)
-
 * http://www.letseehere.com/reverse-proxy-web-sockets
 
 Socket.io and Nginx 1.1
