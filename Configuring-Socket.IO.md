@@ -61,6 +61,9 @@ The following options can be configured.
 * **browser client handler** defaults to `false`
  * A function that should serve all static handling, including socket.io.js et al.
 
+* **force new connection** defaults to `false`
+ * Force multiple io.connect() calls to the same server to use different connections.
+
 > ### The browser client handler function
 > 
 > This function receives 2 arguments:
