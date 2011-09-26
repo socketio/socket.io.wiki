@@ -6,3 +6,4 @@ This is a list of open source projects that leverage Socket.IO. This is exclusiv
 * [Blaggart](http://beta.blaggart.com) Real-time pixel graffiti on an infinite canvas.
 * [ShareJS](https://github.com/josephg/ShareJS) A library for making realtime collaborative web apps
 * [ASLville](http://aslville.com) A web application for chatting with pseudo-random strangers.
+* [Top Hat Monocle](http://www.tophatmonocle.com) A real-time classroom interaction tool.
