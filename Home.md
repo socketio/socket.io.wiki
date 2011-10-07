@@ -34,7 +34,7 @@
 * **Perl**
   * [vti/pocketio](https://github.com/vti/pocketio)
 * **Go**
-  * [madari/go-socket.io](https://github.com/madari/go-socket.io)
+  * [madari/go-socket.io](https://github.com/madari/go-socket.io) (Currently not compatible with 0.7+)
 * **Python**
   * [MrJoes/tornadio](https://github.com/MrJoes/tornadio)
   * [gevent-socketio](https://bitbucket.org/Jeffrey/gevent-socketio)
