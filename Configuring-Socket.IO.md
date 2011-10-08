@@ -8,10 +8,12 @@ The following options can be configured.
 
 ### Server
 
-* **origins** defaults to `*:*` * The origins that are allowed to connect to
+* **origins** defaults to `*:*`
+ * The origins that are allowed to connect to
   the Socket.IO server.
 
-* **store** defaults to `MemoryStore` * A store instance that is used to for
+* **store** defaults to `MemoryStore`
+ * A store instance that is used to for
   client storage logic. See
   [MemoryStore](https://github.com/LearnBoost/Socket.IO/blob/master/lib/stores/memory.js)
   for working implementation. The MemoryStore only allows you deploy socket.io
@@ -19,20 +21,24 @@ The following options can be configured.
   multiple servers you can use our `RedisStore` which uses the Redis NoSQL
   database as man in the middle.
 
-* **logger** defaults to `Logger` * A logger instance that is used to output
+* **logger** defaults to `Logger`
+ * A logger instance that is used to output
   log information. See
   [Logger](https://github.com/LearnBoost/Socket.IO/blob/master/lib/logger.js)
   for working implementation.
 
-* **static** defaults to `Static` * A Static instance that is used to serve the
+* **static** defaults to `Static`
+ * A Static instance that is used to serve the
   socket.io client and it's dependencies. See
   [Static](https://github.com/LearnBoost/socket.io/blob/master/lib/static.js)
   for working implementation.
 
-* **heartbeats** defaults to `true` * Should we use heartbeats to check the
+* **heartbeats** defaults to `true`
+ * Should we use heartbeats to check the
  health of Socket.IO connections.
 
-* **resource** defaults to `/socket.io` * The begin point where Socket.IO
+* **resource** defaults to `/socket.io`
+ * The begin point where Socket.IO
  starts looking for incoming connections.  This should be the same between the
  client and the server.
 
@@ -147,7 +153,6 @@ The following options can be configured.
 * **force new connection** defaults to `false`
  * Force multiple io.connect() calls to the same server to use different
  connections.
-
 
 > ### The browser client handler function
 > 
