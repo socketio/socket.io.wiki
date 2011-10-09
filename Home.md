@@ -31,6 +31,7 @@
 * **Java**
   * [ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
   * [benkay/java-socket.io.client](https://github.com/benkay/java-socket.io.client)
+  * [Ovea/Socket.IO-Java](https://github.com/Ovea/Socket.IO-Java)
 * **Perl**
   * [vti/pocketio](https://github.com/vti/pocketio)
 * **Go**
