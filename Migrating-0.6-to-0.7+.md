@@ -2,20 +2,6 @@ This document is a starter guide for migrating Socket.IO v0.6.x applications to 
 
 # Client
 
-### Loading the client
-
-In v0.7, load the client with:
-
-```html
-<script src="http:<uri:port>/socket.io/socket.io.js"></script>
-```
-
-If your web app and socket.io are on the same server and port, you can simply do:
-
-```html
-<script src="/socket.io/socket.io.js"></script>
-```
-
 ### Connecting to Socket.IO
 
 In v0.6.x you would instantiate a socket and connect to it with something like:
