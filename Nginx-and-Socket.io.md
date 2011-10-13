@@ -12,7 +12,7 @@ Socket.io and Nginx 1.1
 
 The unstable branch, Nginx 1.1, has support for proxying HTTP/1.1 connections. Simply use `proxy_pass`.
 
-__NOTE:__ At time of writing (v1.1.1), Nginx 1.1 still can't support web sockets.
+__NOTE:__ At time of writing (v1.1.4), Nginx 1.1 still can't support web sockets.
 
 ``` nginx
 server {
