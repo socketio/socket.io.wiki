@@ -54,7 +54,7 @@ git checkout <branchname>
 
 Where `<branchname>` is the name of the branch your creating. I usually name it `bug/000` so I know that the branch is used to fix a bug for issue #000.
 
-Once you have created the a patch for the issue you should always run the test suite. There are [Makefiles](http://en.wikipedia.org/wiki/Make_(software)) in the root of the repositories.
+Once you have created the a patch for the issue you should always run the test suite. There are [Makefiles](http://en.wikipedia.org/wiki/Make_%28software%29) in the root of the repositories.
 
 ### Running tests for Socket.IO
 
