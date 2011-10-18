@@ -5,6 +5,7 @@
 * [Migrating 0.6.x to 0.7+](https://github.com/LearnBoost/Socket.IO/wiki/Migrating-0.6-to-0.7+)
 * [Configuring Socket.IO](https://github.com/LearnBoost/Socket.IO/wiki/Configuring-Socket.IO)
 * [Authorization and handshaking](https://github.com/LearnBoost/socket.io/wiki/Authorizing)
+* [Socket.IO and firewalls](https://github.com/LearnBoost/socket.io/wiki/Socket.IO-and-firewall-software)
 
 ### FAQ
 
