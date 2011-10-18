@@ -1,8 +1,10 @@
-After finding out that nearly 3% out of 100.000 requests were from beyond a firewall and thus unable to reach our Node instance on port 4000, we needed to come up with an alternative (fallback) port. However, there's personal firewalls, and some of them are known to block Websockets.
+After finding out that nearly 3% out of 100.000 requests were from beyond a firewall and thus unable to reach our Node instance on port 4000, we needed to come up with an alternative (fallback) port. However, there's personal firewalls, and some of them are known to block WebSockets.
 
 Time, therefore, to test which firewall eats what.
 
-All tests were done in a virtual machine with only one of the software packages installed per test. The VM was rolled back to a clean snapshot after each test run. If at all possible, I tried to test on both the vanilla settings, and the "zomg paranoid panix button" settings.
+### Test environment
+
+All tests were done in a Virtual Machine (parallels 6) running Windows XP. Only one of the software packages where installed per test and the Virtual Machine was rolled back to a clean snapshot after each run. The software was tested with the default settings and the the "zomg paranoid panix button" settings.
 
 I've done two tests:
 
@@ -15,9 +17,9 @@ Browser cache was disabled, cookies cleared between each testing run. I used Chr
 
 ## TL;DR
 
-* Non-Websockets connections were never an issue
-* Websockets are not blocked by most firewalls. (Only Avast, AVG and BitDefender block)
-* Most blocking firewalls *do* allow Websockets on port 843
+* Non-WebSockets connections were never an issue
+* WebSockets are not blocked by most firewalls. (Only Avast, AVG and BitDefender block)
+* Most blocking firewalls *do* allow WebSockets on port 843
 
 ## Test Results
 
@@ -45,12 +47,12 @@ In alphabetical order:
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-windefender">Windows Defender</h3>
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-mse">Microsoft Security Essentials</h3>
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-avast">Avast Internet Security</h3>
@@ -71,22 +73,22 @@ Interestingly enough, McAfee notified me of a Trojan my VM appeared to have, and
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-norton">Norton Internet Security 2011</h3>
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-eset">ESET Smart Security 5</h3>
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-za">ZoneAlarm Extreme Security</h3>
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-panda">Panda Internet Security</h3>
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-comodo">Comodo Internet Security Pro
@@ -96,12 +98,12 @@ Interestingly enough, Comodo cried wolf about the entries in the hosts file that
 
 I assume Comodo's free firewall is the same as the one included in this package, so I didn't test it separately.
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-kaspersky">Kaspersky Internet Security 2011</h3>
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-avg">AVG Internet Security 2012</h3>
@@ -109,7 +111,7 @@ I assume Comodo's free firewall is the same as the one included in this package,
 The first one to ask questions about the browser opening connections to Node on port 4000. After that it's smooth sailing.
 
 * No questions asked about port 80 or 843 under Firefox
-* Websockets get blocked on *all* ports, despite AVG's logs showing the connection was allowed.
+* WebSockets get blocked on *all* ports, despite AVG's logs showing the connection was allowed.
 * Non-websocket transports work fine, apart from the initial question whether the user wants to allow their browser to connect to the internet.
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-avira">Avira Antivirus Premium</h3>
@@ -122,21 +124,21 @@ Bitdefender has a fair bit of options to make the firewall super paranoid.
 Wonderful, let's switch on ALL the options... =]
 
 * Allows Firefox to connect on any port
-* Websockets are blocked, but Chrome falls back to XHR-polling (interestingly enough, this does not happen with other antivirus products; there, Chrome just fails to connect. Might be an issue with my test code). Bitdefender logs it as stealth traffic.
+* WebSockets are blocked, but Chrome falls back to XHR-polling (interestingly enough, this does not happen with other antivirus products; there, Chrome just fails to connect. Might be an issue with my test code). Bitdefender logs it as stealth traffic.
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-trendmicro">Trend Micro Titanium Maximum Security 2012</h3>
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-onlinearmor">Online Armor++</h3>
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-privoxy">Privoxy</h3>
 
 I used Privoxy's default settings. Since the user can cook up any rule they want, it *would* be possible to block the handshake, I think, but I don't consider it very likely.
 
-* Chrome can do its Websockets magic through any available port
+* Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
