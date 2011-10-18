@@ -1,17 +1,21 @@
-All tests were done in a virtual machine with only one of the software packages installed. VM was rolled back to a clean snapshot after each test run. If at all possible, I tried to test on both the vanilla settings, and the "zomg paranoid panix button" settings.
+After finding out that nearly 3% out of 100.000 requests were from beyond a firewall and thus unable to reach our Node instance on port 4000, we needed to come up with an alternative (fallback) port. However, there's personal firewalls, and some of them are known to block Websockets.
+
+Time, therefore, to test which firewall eats what.
+
+All tests were done in a virtual machine with only one of the software packages installed per test. The VM was rolled back to a clean snapshot after each test run. If at all possible, I tried to test on both the vanilla settings, and the "zomg paranoid panix button" settings.
 
 I've done two tests:
 
 * with no special firewall rules on the host machine
 * with port 4000 blocked on the host machine, to emulate the VM being behind some corporate firewall.
 
-The client will initially try to connect to port 4000 and fall back to ports 80 or 843, if that doesn't work. I also tested different orders for port 80 and 843, to make sure both work (or not).
+The client js will initially try to connect to port 4000 and fall back to ports 80 or 843, if that doesn't work. I also tested different orders for port 80 and 843, to make sure both work (or not).
 
-Browser cache was disabled, cookies cleared between each testing run. I used Chrome and Firefox (3.6). Where possible, I checked in IE as well, but since IE doesn't kill cookies when you tell it to, I mostly tried in browsers that do. This exercise is painful enough as it is.
+Browser cache was disabled, cookies cleared between each testing run. I used Chrome and Firefox (3.6). Where possible, I checked in IE as well, but since IE doesn't kill cookies when you tell it to, I mostly tried in browsers that do. This exercise is painful enough as it is...
 
 ## TL;DR
 
-* Non-Websockets connections were never an issue.
+* Non-Websockets connections were never an issue
 * Websockets are not blocked by most firewalls. (Only Avast, AVG and BitDefender block)
 * Most blocking firewalls *do* allow Websockets on port 843
 
@@ -54,8 +58,8 @@ In alphabetical order:
 The only change I made was removing the local network from the friends list.
 Production sites tend to be outside that range as well.
 
-* With no firewall active, all browsers connect to port 4000.
-* FF / IE, firewall blocks 4000: both 80 and 843 work.
+* With no firewall active, all browsers connect to port 4000
+* FF / IE, firewall blocks 4000: both 80 and 843 work
 * Chrome, FW: Oh dear, Avast eats our WebSocket at port 80. This is what got me to add port 843 to the list of options in the first place (well, @3rd-Eden told me, actually). Lo and behold: port 843 *works*.
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-mcafee">McAfee Total Protection 2011</h3>
