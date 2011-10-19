@@ -35,11 +35,13 @@ The `handshakeData` object contains the following information:
  , address: socket.address()  // <Object> remoteAddress and remotePort object
  , xdomain: !!headers.origin  // <Boolean> was it a cross domain request?
  , secure: socket.secure      // <Boolean> https connection
+ , issued: +date              // <Number> EPOCH of when the handshake was created
+ , path: request.url          // <String> the entrance path of the request
+ , query: data.query          // <Object> the result of url.parse().query or a empty object
 }
 ```
 
-The `address` is the result of
-[socket.address()](http://nodejs.org/docs/v0.4.8/api/all.html#socket.address)
+The `address` follows the API of [socket.address()](http://nodejs.org/docs/v0.4.8/api/all.html#socket.address)
 
 After we fetched all information we check if a global authorization function has
 been configured. If this is the case we pass it in authorization function the
