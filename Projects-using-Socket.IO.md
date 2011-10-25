@@ -10,3 +10,4 @@ This is a list of open source projects that leverage Socket.IO. This is exclusiv
 * [ShareJS](https://github.com/josephg/ShareJS) A library for making realtime collaborative web apps
 * [ASLville](http://aslville.com) A web application for chatting with pseudo-random strangers.
 * [Top Hat Monocle](http://www.tophatmonocle.com) A real-time classroom interaction tool.
+* [Zynga Poker] (http://m.poker.zynga.com/pokerjs/) Zynga Poker HTML5, multiplayer poker game.
