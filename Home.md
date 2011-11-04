@@ -40,7 +40,8 @@
 * **Go**
   * [madari/go-socket.io](https://github.com/madari/go-socket.io) (Currently not compatible with 0.7+)
 * **Python**
-  * [MrJoes/tornadio](https://github.com/MrJoes/tornadio) (Currently not compatible with 0.7+)
+  * [MrJoes/tornadio2](https://github.com/MrJoes/tornadio2) (0.7+)
+  * [MrJoes/tornadio](https://github.com/MrJoes/tornadio) (0.6)
   * [gevent-socketio](https://bitbucket.org/Jeffrey/gevent-socketio)
 * **Ruby**
   * [markjeee/Socket.IO-rack](https://github.com/markjeee/Socket.IO-rack)
