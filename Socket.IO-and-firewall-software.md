@@ -4,7 +4,7 @@ Time, therefore, to test which firewall eats what.
 
 ### Test environment
 
-All tests were done in a Virtual Machine (parallels 6) running Windows XP. Only one of the software packages where installed per test and the Virtual Machine was rolled back to a clean snapshot after each run. The software was tested with the default settings and the the "zomg paranoid panix button" settings.
+All tests were done in a Virtual Machine (parallels 6) running Windows XP. Only one of the software packages where installed per test and the Virtual Machine was rolled back to a clean snapshot after each run. The software was tested with the default settings and the "zomg paranoid panix button" settings.
 
 I've done two tests:
 
