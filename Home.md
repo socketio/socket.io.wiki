@@ -45,6 +45,7 @@
   * [MrJoes/tornadio](https://github.com/MrJoes/tornadio) (0.6)
   * [gevent-socketio](https://bitbucket.org/Jeffrey/gevent-socketio)
 * **Ruby**
+  * [dkastner/Socket.io-ruby](https://github.com/dkastner/Socket.io-ruby)
   * [markjeee/Socket.IO-rack](https://github.com/markjeee/Socket.IO-rack)
 * **Flash**
   * [simb/FlashSocket.IO](https://github.com/simb/FlashSocket.IO)
