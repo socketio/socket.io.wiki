@@ -1,9 +1,14 @@
 -This is a list of open source projects that leverage Socket.IO. This is exclusively for apps and plugins that are ready-to-use (eg: a chat program).
 
--
-
-[meetbymaps.com](http://meetbymaps.com) Mixes facebook and google maps to create a realtime geo-social network.Chat between users and other like events, point of interest, etc.In Your position will be placed a marker that follows your movements.
-
-[peepo.com](http://www.peepo.com) live comments, diagrams and chat in HTML5, as you play the ancient game of Go, against the open-source Go engine: [pachi](http://repo.or.cz/w/pachi.git).
-
-[sociowriter.com](http://sociowriter.com) A platform for people to write stories together in a collaborative community manner.
+* [Pega.IO](http://github.com/Gootch/pega.io) Dead simple pub/sub using Socket.IO. Use HTTP POST to push messages out to connected clients (from any back-end)
+* [meetbymaps.com](http://meetbymaps.com) Mixes facebook and google maps to create a realtime geo-social network.Chat between users and other like events, point of interest, etc.In Your position will be placed a marker that follows your movements.
+* [DigitalFoosball](http://digitalfoosball.com/) The world's first digital foosball table // using latest HTML5/CSS3, JavaScript, NodeJS, CouchDB,… See our [Github](https://github.com/sinnerschrader/digitalfoosball) Project
+* [peepo.com](http://www.peepo.com) live comments, diagrams and chat in HTML5, as you play the ancient game of Go, against the open-source Go engine: [pachi](http://repo.or.cz/w/pachi.git).
+* [sociowriter.com](http://sociowriter.com) A platform for people to write stories together in a collaborative community manner.
+* [Etherpad Lite](https://github.com/pita/etherpad-lite) A much leighter Etherpad based on node.js
+* [Blaggart](http://beta.blaggart.com) Real-time pixel graffiti on an infinite canvas.
+* [ShareJS](https://github.com/josephg/ShareJS) A library for making realtime collaborative web apps
+* [ASLville](http://aslville.com) A web application for chatting with pseudo-random strangers.
+* [Top Hat Monocle](http://www.tophatmonocle.com) A real-time classroom interaction tool.
+* [Zynga Poker] (http://m.poker.zynga.com/pokerjs/) Zynga Poker HTML5, multiplayer poker game.
+* [NodeaSnake] (http://www.ymutlu.com/experiment/nodeasnake/) NodeaSnake multiplayer snake game.
