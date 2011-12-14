@@ -22,7 +22,7 @@ request that might be needed later this is done for two reasons:
     headers or IP address.
 2.  Not all transports sends headers when they attempt to establish a real time
     connection with the server, so we store the handshake data internally so we
-    are sure users can re-use this data again for when the client is connect.
+    are sure users can re-use this data again for when the client is connected.
     For example you might want to read out the session id from the cookie
     headers and initialize the Express session for the connected socket.
 
@@ -43,7 +43,7 @@ The `handshakeData` object contains the following information:
 
 The `address` follows the API of [socket.address()](http://nodejs.org/docs/v0.4.8/api/all.html#socket.address)
 
-After we fetched all information we check if a global authorization function has
+After we fetch all information, we check if a global authorization function has
 been configured. If this is the case we pass it in authorization function the
 handshakeData object and a callback function. When the callback is called, we
 store the handshakeData internally so it can later be accessed during the
@@ -63,7 +63,7 @@ io.configure(function (){
 });
 ```
 
-In side the authorization function above you receive 2 arguments
+Inside the authorization function above you receive 2 arguments:
 
 1.  handshakeData, the handshakeData object that we generated during
     handshaking.
