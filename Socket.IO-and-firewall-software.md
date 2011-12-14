@@ -64,6 +64,8 @@ Production sites tend to be outside that range as well.
 * FF / IE, firewall blocks 4000: both 80 and 843 work
 * Chrome, FW: Oh dear, Avast eats our WebSocket at port 80. This is what got me to add port 843 to the list of options in the first place (well, @3rd-Eden told me, actually). Lo and behold: port 843 *works*.
 
+Note, this research was done using avast 6.0.1289 or older. The version 6.0.1367 seems to fix at least some of the issues.
+
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-mcafee">McAfee Total Protection 2011</h3>
 
 Interestingly enough, McAfee notified me of a Trojan my VM appeared to have, and that Windows Defender and Avast never mentioned. Interesting.
