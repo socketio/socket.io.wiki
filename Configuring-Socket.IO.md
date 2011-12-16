@@ -77,7 +77,7 @@ The following options can be configured.
  * Enable the flash policy server if the flashsocket transport is enabled.
 
 * **flash policy port** defaults to `10843`
- * By default the Socket.IO client will check port 1084 on your server to see
+ * By default the Socket.IO client will check port 10843 on your server to see
  if flashsocket connections are allowed. The Adobe Flash Player normally uses
  843 as default port, but we decided to default to a non root port.
 
