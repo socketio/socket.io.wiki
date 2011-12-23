@@ -34,6 +34,7 @@
   * [ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
   * [benkay/java-socket.io.client](https://github.com/benkay/java-socket.io.client)
   * [Ovea/Socket.IO-Java](https://github.com/Ovea/Socket.IO-Java)
+  * [Gottox/io.socket](https://github.com/Gottox/io.socket)
 * **Lua**
   * [ignacio/LuaNode-Socket.IO](https://github.com/ignacio/LuaNode-Socket.IO)
 * **Perl**
