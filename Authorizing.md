@@ -88,7 +88,7 @@ io.configure(function (){
 
       if (data.authorized) {
         handshakeData.foo = 'bar';
-        for(var prop in data) handshakeData[prop] = data[data];
+        for(var prop in data) handshakeData[prop] = data[prop];
         callback(null, true);
       } else {
         callback(null, false);
