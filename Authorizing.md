@@ -105,7 +105,7 @@ inside the namespace authentication. But also any data you add to the object
 will be available during the namespace authorization.
 
 Not only the namespace has access to the `handshakeData` but also the connected
-socket. So any data your store during the handshake can be accessed during the
+socket. So any data you store during the handshake can be accessed during the
 `connection` event of a namespace by accessing the `socket.handshake` property
 as illustrated below:
 
