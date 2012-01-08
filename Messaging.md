@@ -4,7 +4,7 @@ Sending messages is one of the most important aspects of working with Socket.IO.
 ## Message flags
 Message flags allow Socket.IO to process messages or events differently, these flags allows you to configure how the messages should be send or emitted to the client. This allows you to write flexible and agile messaging system on top Socket.IO.
 
-The using message flags is not required but they can simplify the development process of your application by doing all the hard work for you. The following flags are available on the server side: 
+Using message flags is not required but they can simplify the development process of your application by doing all the hard work for you. The following flags are available on the server side: 
 
 ### .broadcast
 Sends the message or event to every connected user in the current namespace, except to your self.
