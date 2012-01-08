@@ -155,7 +155,7 @@ io.of('/private').authorization(function (handshakeData, callback) {
   console.dir(handshakeData);
   handshakeData.foo = 'baz';
   callback(null, true);
-}).connection(function (socket) {
+}).on('connection', function (socket) {
   console.dir(socket.handshake.foo);
 });
 ```
