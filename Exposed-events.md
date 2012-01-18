@@ -3,6 +3,7 @@ Struggling to find this documentation, so adding here what I know...
 # Unknown
 
 The following are rumored to exist, but need documentation.  If you know, please add to either the client or server section below.
+
  - `'reconnect_failed'` event.  
  - `'reconnect'` event.
 
