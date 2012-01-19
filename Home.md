@@ -20,12 +20,14 @@
 * [HAProxy and Socket.IO](http://stackoverflow.com/questions/4360221/haproxy-websocket-disconnection/4737648#4737648)
 * [Varnish and Socket.IO](https://github.com/LearnBoost/socket.io/wiki/Varnish-and-Socket.IO)
 * [Socket.IO Express and Sessions](http://www.danielbaulig.de/socket-ioexpress/)
+* [Socket.IO on Clouds](https://github.com/pubnub/pubnub-api/tree/master/socket.io)
 
 ### Presentations and slides
 
 * [nodecamp.eu 2011 (slides)](http://www.slideshare.net/3rdEden/socketio-8284496)
 * [nodeconf 2011 (slides)](http://cl.ly/0B0C3f133K1m3j422n0K)
 * [camp.nodejs 2010 (video)](http://camp.nodejs.org/videos/session-06_socketio_workshop-guillermo_rauch.html)
+* [socket.io-pubnub 2012 (videos)](http://vimeo.com/pubnub)
 
 ### In other languages
 
