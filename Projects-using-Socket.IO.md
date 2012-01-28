@@ -13,3 +13,4 @@
 * [Top Hat Monocle](http://www.tophatmonocle.com) A real-time classroom interaction tool.
 * [Zynga Poker] (http://m.poker.zynga.com/pokerjs/) Zynga Poker HTML5, multiplayer poker game.
 * [NodeaSnake] (http://www.ymutlu.com/experiment/nodeasnake/) NodeaSnake multiplayer snake game.
+* [Hangout Canopy] (http://hangoutcanopy.com) Google Chrome extension that creates a real-time stream of Hangouts.
