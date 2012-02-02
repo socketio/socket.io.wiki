@@ -82,6 +82,7 @@ Interestingly enough, McAfee notified me of a Trojan my VM appeared to have, and
 
 * Chrome can do its WebSockets magic through any available port
 * Other browsers can connect through any available port
+* It does however block WebSocket connections from localhost
 
 <h3 id="sdflshfdkhsdflhjsdflhjsdf-za">ZoneAlarm Extreme Security</h3>
 
