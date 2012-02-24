@@ -9,3 +9,9 @@ If your web app and socket.io are on the same server and port, you can simply in
 ```html
 <script src="/socket.io/socket.io.js"></script>
 ```
+
+Socket.io client can also include optional version numbers, in order to maximize caching performance. You can simply include the version number within javascript filename;
+
+```html
+<script src="/socket.io/socket.io.v0.0.1.js"></script>
+```
