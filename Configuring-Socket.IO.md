@@ -107,6 +107,9 @@ The following options can be configured.
  * A function that should serve all static handling, including socket.io.js et
  al.
 
+* **match origin protocol** defaults to `false`
+ * Meant to be used when running socket.io behind a proxy. Should be set to true when you want the location handshake to match the protocol of the origin. This fixes issues with terminating the SSL in front of Node and forcing location to think it's wss instead of ws.
+
 ### Client
 
 * **resource** defaults to `socket.io`
