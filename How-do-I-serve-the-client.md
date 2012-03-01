@@ -15,3 +15,5 @@ Socket.io client can also include optional version numbers, in order to maximize
 ```html
 <script src="/socket.io/socket.io.v0.0.1.js"></script>
 ```
+
+If you choose to serve the client through other means, you can clone the `socket.io-client` repository and look at the `dist/` subdirectory.
