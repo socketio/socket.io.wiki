@@ -227,3 +227,5 @@ io.set('transports', [                     // enable all transports (optional if
   , 'jsonp-polling'
 ]);
 ```
+
+Heroku has provided their own set of [recommended set of options](http://devcenter.heroku.com/articles/using-socket-io-with-node-js-on-heroku).
