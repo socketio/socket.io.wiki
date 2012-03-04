@@ -17,6 +17,8 @@ On the server, assuming `var io = require('socket.io')`,
 
 # Client
 
+The client doc (including event list) is available here: https://github.com/LearnBoost/socket.io-client
+
 On the client, assuming `var socket = io.connect(host, options)`,
 
  - `socket.on('anything', function(data, callback) {})` - "anything" can be any event except for the reserved ones.  data is data, and callback can be used to send a reply.
