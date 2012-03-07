@@ -11,8 +11,8 @@ The following are rumored to exist, but need documentation.  If you know, please
 
 On the server, assuming `var io = require('socket.io')`, 
 
- - `io.sockets.on('connection'), function(socket) {})` - initial connection from a client.  `socket` argument should be used in further communication with the client. 
- - `socket.on('anything'), function(data) {})` - "anything" can be any event except for the reserved ones.
+ - `io.sockets.on('connection', function(socket) {})` - initial connection from a client.  `socket` argument should be used in further communication with the client. 
+ - `socket.on('anything', function(data) {})` - "anything" can be any event except for the reserved ones.
  - `socket.on('disconnect', function() {})` - fired when the socket disconnects?  Not sure when exactly, i.e. will it only fire if client initiates disconnect or also if server initiates disconnect.  Does it fire on unexpected network failure, or a mobile device losing connection?
 
 # Client
