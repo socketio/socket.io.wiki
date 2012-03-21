@@ -1,5 +1,6 @@
 -This is a list of open source projects that leverage Socket.IO. This is exclusively for apps and plugins that are ready-to-use (eg: a chat program).
 
+* [Space invaders] (http://www.webdigi.co.uk/fun/space/) Play space invaders with iPhone/iPad as the controller.
 * [Lucky Orange](http://www.luckyorange.com) Real Time Analytics, Visitor Map, Live Visitor Recordings, Live Chat, Heatmaps, polls and more.
 * [Pega.IO](http://github.com/Gootch/pega.io) Dead simple pub/sub using Socket.IO. Use HTTP POST to push messages out to connected clients (from any back-end)
 * [meetbymaps.com](http://meetbymaps.com) Mixes facebook and google maps to create a realtime geo-social network.Chat between users and other like events, point of interest, etc.In Your position will be placed a marker that follows your movements.
