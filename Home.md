@@ -39,6 +39,8 @@
   * [Gottox/socket.io-java-client](https://github.com/Gottox/socket.io-java-client)
 * **Lua**
   * [ignacio/LuaNode-Socket.IO](https://github.com/ignacio/LuaNode-Socket.IO)
+* **Objective-C**
+  * [pkyeck/socket.IO-objc](https://github.com/pkyeck/socket.IO-objc)
 * **Perl**
   * [vti/pocketio](https://github.com/vti/pocketio)
 * **Go**
