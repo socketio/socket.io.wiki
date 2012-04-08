@@ -16,7 +16,7 @@ initiated with either a XHR request or JSONP request (for cross domain
 requests).
 
 When the server receives a connection it will start gathering data from the
-request that might be needed later this is done for two reasons:
+request that might be needed later. This is done for two reasons:
 
 1.  Users might want authorize the clients based on information from the
     headers or IP address.
