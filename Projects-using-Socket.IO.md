@@ -1,5 +1,6 @@
 -This is a list of open source projects that leverage Socket.IO. This is exclusively for apps and plugins that are ready-to-use (eg: a chat program).
 
+* [Yaecron Galaxy] (http://yaecron.yhoko.com) HTML5-based space exploring, fighting and building game.
 * [Space invaders] (http://www.webdigi.co.uk/fun/space/) Play space invaders with iPhone/iPad as the controller.
 * [Lucky Orange](http://www.luckyorange.com) Real Time Analytics, Visitor Map, Live Visitor Recordings, Live Chat, Heatmaps, polls and more.
 * [Pega.IO](http://github.com/Gootch/pega.io) Dead simple pub/sub using Socket.IO. Use HTTP POST to push messages out to connected clients (from any back-end)
