@@ -174,7 +174,7 @@ from the Express web framework. It allows you to configure Socket.IO based on
 `NODE_ENV` environment flags such as _production_ and _development_.
 
 When the `configure()` is called without an environment flag it will run in
-every environment. In side the configure function you can use the **set**,
+every environment. Inside the configure function you can use the **set**,
 **enable** and **disable**. The example below will enable the Flashsocket and
 etag for `production` and only allow WebSocket connection when developing.
 
