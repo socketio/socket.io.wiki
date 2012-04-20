@@ -1,6 +1,6 @@
 After finding out that nearly 3% out of 100k requests were from beyond a firewall and thus unable to reach our Node instance on port 4000, we needed to come up with an alternative (fallback) port. However, there's personal firewalls, and some of them are known to block WebSockets.
 
-Some networks also interrupt WebSocket traffic over port 80 -- we've found several middle schools (even ones that don't filter Facebook) having trouble with WebSockets. Moving WebSocket traffic to port 443 (with and without SSL) fixed the problem.
+Some networks also interrupt WebSocket traffic over port 80 -- we've found several schools (even ones that don't filter Facebook) having trouble with WebSockets. Moving WebSocket traffic to port 443 (with and without SSL) fixed the problem.
 
 An excellent test/diagnostic page for WebSockets network compatibility exists at: 
 http://websocketstest.com/
