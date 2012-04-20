@@ -1,7 +1,11 @@
-After finding out that nearly 3% out of 100.000 requests were from beyond a firewall and thus unable to reach our Node instance on port 4000, we needed to come up with an alternative (fallback) port. However, there's personal firewalls, and some of them are known to block WebSockets.
+After finding out that nearly 3% out of 100k requests were from beyond a firewall and thus unable to reach our Node instance on port 4000, we needed to come up with an alternative (fallback) port. However, there's personal firewalls, and some of them are known to block WebSockets.
 
-Time, therefore, to test which firewall eats what.
+Some networks also interrupt WebSocket traffic over port 80 -- we've found several middle schools (even ones that don't filter Facebook) having trouble with WebSockets. Moving WebSocket traffic to port 443 (with and without SSL) fixed the problem.
 
+An excellent test/diagnostic page for WebSockets network compatibility exists at: 
+http://websocketstest.com/
+
+We also tested a number of firewall software:
 ### Test environment
 
 All tests were done in a Virtual Machine (parallels 6) running Windows XP. Only one of the software packages where installed per test and the Virtual Machine was rolled back to a clean snapshot after each run. The software was tested with the default settings and the "zomg paranoid panix button" settings.
