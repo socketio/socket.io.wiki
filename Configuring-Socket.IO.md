@@ -45,7 +45,9 @@ The following options can be configured.
 * **transports** defaults to `websocket, htmlfile, xhr-polling, jsonp-polling`
  * A array of allowed transport methods. The flashsocket transport is disabled
  by default, and can be enabled by setting the transports with the
- `flashsocket` option included.
+ `flashsocket` option included. 
+
+ * `flashsocket` will not activate on Chrome or other browsers that fully support WebSockets, even if `flashsocket` is specified as the only transport. To test `flashsocket`, use IE 8 or IE 9, or other browsers that don't natively support WebSockets.
 
 * **authorization** defaults to `false` * Global authorization for Socket.IO
  access, this is called when the initial handshake is performed with the
