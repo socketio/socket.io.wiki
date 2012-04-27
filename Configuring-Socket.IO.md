@@ -112,52 +112,15 @@ The following options can be configured.
 * **match origin protocol** defaults to `false`
  * Meant to be used when running socket.io behind a proxy. Should be set to true when you want the location handshake to match the protocol of the origin. This fixes issues with terminating the SSL in front of Node and forcing location to think it's wss instead of ws.
 
-### Client
+```js
+var socket = require('socket.io').listen(80, {
+  // options can go here
+});
 
-* **resource** defaults to `socket.io`
-  * Note the subtile diff difference between the server, this is one is missing
-  a `/`. These 2 should be in sync with the server to prevent miss matches.
+// or you can use the .set method
 
-* **connect timeout** defaults to `10000` ms
- * How long should Socket.IO wait before it aborts the connection attempt with
- the server to try another fall-back. Please note that some transports require a
- longer timeout than others. Setting this really low could potentially harm
- them.
-
-* **try multiple transports** defaults to `true`
- * When Socket.IO reconnects and it keeps failing over and over again, should
- it try all available transports when it finally gives up.
-
-* **reconnect** defaults to `true`
- * Should Socket.IO automatically reconnect when it detects a dropped
- connection or timeout.
-
-* **reconnection delay** defaults to `500` ms
-  * The initial timeout to start a reconnect, this is increased using a
-  exponential back off algorithm each time a new reconnection attempt has been
-  made.
-
-* **reconnection limit** defaults to `Infinity`
-  * The maximum reconnection delay in milliseconds, or Infinity.
-
-* **max reconnection attempts** defaults to `10`
-  * How many times should Socket.IO attempt to reconnect with the server after a
-  a dropped connection. After this we will emit the `reconnect_failed` event.
-
-* **sync disconnect on unload** defaults to `true`
- * Do we need to send a disconnect packet to server when the browser unloads.
-
-* **auto connect** defaults to `true`
- * When you call `io.connect()` should Socket.IO automatically establish a
- connection with the server.
-
-* **flash policy port** defaults to `10843`
- * If you have Flashsocket enabled, this should match the same port as the
- server.
-
-* **force new connection** defaults to `false`
- * Force multiple io.connect() calls to the same server to use different
- connections.
+socket.set(key, value);
+```
 
 > ### The browser client handler function
 > 
@@ -231,3 +194,56 @@ io.set('transports', [                     // enable all transports (optional if
 ```
 
 Heroku has provided their own set of [recommended set of options](http://devcenter.heroku.com/articles/using-socket-io-with-node-js-on-heroku).
+
+### Client
+
+* **resource** defaults to `socket.io`
+  * Note the subtile diff difference between the server, this is one is missing
+  a `/`. These 2 should be in sync with the server to prevent miss matches.
+
+* **connect timeout** defaults to `10000` ms
+ * How long should Socket.IO wait before it aborts the connection attempt with
+ the server to try another fall-back. Please note that some transports require a
+ longer timeout than others. Setting this really low could potentially harm
+ them.
+
+* **try multiple transports** defaults to `true`
+ * When Socket.IO reconnects and it keeps failing over and over again, should
+ it try all available transports when it finally gives up.
+
+* **reconnect** defaults to `true`
+ * Should Socket.IO automatically reconnect when it detects a dropped
+ connection or timeout.
+
+* **reconnection delay** defaults to `500` ms
+  * The initial timeout to start a reconnect, this is increased using a
+  exponential back off algorithm each time a new reconnection attempt has been
+  made.
+
+* **reconnection limit** defaults to `Infinity`
+  * The maximum reconnection delay in milliseconds, or Infinity.
+
+* **max reconnection attempts** defaults to `10`
+  * How many times should Socket.IO attempt to reconnect with the server after a
+  a dropped connection. After this we will emit the `reconnect_failed` event.
+
+* **sync disconnect on unload** defaults to `true`
+ * Do we need to send a disconnect packet to server when the browser unloads.
+
+* **auto connect** defaults to `true`
+ * When you call `io.connect()` should Socket.IO automatically establish a
+ connection with the server.
+
+* **flash policy port** defaults to `10843`
+ * If you have Flashsocket enabled, this should match the same port as the
+ server.
+
+* **force new connection** defaults to `false`
+ * Force multiple io.connect() calls to the same server to use different
+ connections.
+
+```js
+var socket = io.connect('http://server.com', {
+  // options here
+});
+```
