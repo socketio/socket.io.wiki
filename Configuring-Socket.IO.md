@@ -63,13 +63,13 @@ The following options can be configured.
  of seconds to do re open of the connection. This value is sent to the client
  after a successful handshake.
 
-* **heartbeat timeout** defaults to `15` seconds
+* **heartbeat timeout** defaults to `60` seconds
  * The timeout for the client when it should send a new heart beat to the
  server. This value is sent to the client after a successful handshake.
 
-* **heartbeat interval** defaults to `20` seconds
+* **heartbeat interval** defaults to `25` seconds
  * The timeout for the server, we should receive a heartbeat from the client
- within this interval. This should be greater than the `heartbeat timeout`.
+ within this interval. This should be less than the `heartbeat timeout`.
 
 * **polling duration** defaults to `20` seconds
  * The maximum duration of one HTTP poll, if it exceeds this limit it will be
