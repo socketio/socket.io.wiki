@@ -33,6 +33,8 @@
 
 * **Erlang**
   * [yrashk/socket.io-erlang](https://github.com/yrashk/socket.io-erlang)
+* **Android**
+  * [koush/android-websockets](https://github.com/koush/android-websockets)
 * **Java**
   * [ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
   * [Ovea/Socket.IO-Java](https://github.com/Ovea/Socket.IO-Java)
