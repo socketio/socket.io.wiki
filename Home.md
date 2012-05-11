@@ -39,6 +39,7 @@
   * [ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
   * [Ovea/Socket.IO-Java](https://github.com/Ovea/Socket.IO-Java)
   * [Gottox/socket.io-java-client](https://github.com/Gottox/socket.io-java-client)
+  * [yongboy/socketio-netty](http://code.google.com/p/socketio-netty/) (Currently compatible with 0.9+)
 * **Lua**
   * [ignacio/LuaNode-Socket.IO](https://github.com/ignacio/LuaNode-Socket.IO)
 * **Objective-C**
