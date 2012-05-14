@@ -19,3 +19,4 @@
 * [Hangout Canopy] (http://hangoutcanopy.com) Google Chrome extension that creates a real-time stream of Hangouts.
 * [MileWise] (http://milewise.com) Search engine for frequent fliers.
 * [Flowdock](http://www.flowdock.com) Flowdock, team inbox with chat
+* [Spike Engine](http://www.spike-engine.com) A real-time client-server solution for .NET developers.
