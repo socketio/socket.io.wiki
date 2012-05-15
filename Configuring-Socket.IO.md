@@ -83,6 +83,9 @@ The following options can be configured.
  if flashsocket connections are allowed. The Adobe Flash Player normally uses
  843 as default port, but we decided to default to a non root port.
 
+* **destroy buffer size** defaults to `10E7`
+ * Used by the HTTP transports.  The Socket.IO server buffers HTTP request bodies up to this limit.  This limit is not applied to websocket or flashsockets.
+
 * **destroy upgrade** defaults to `true`
  * Do we need to destroy non-socket.io upgrade requests.
 
