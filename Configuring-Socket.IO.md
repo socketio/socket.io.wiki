@@ -16,7 +16,7 @@ The following options can be configured.
  * A store instance that is used to for
   client storage logic. See
   [MemoryStore](https://github.com/LearnBoost/Socket.IO/blob/master/lib/stores/memory.js)
-  for working implementation. The MemoryStore only allows you deploy socket.io
+  for working implementation. The MemoryStore only allows you to deploy socket.io
   on a single process. If you want to scale to multiple process and / or
   multiple servers you can use our `RedisStore` which uses the Redis NoSQL
   database as man in the middle.
@@ -29,7 +29,7 @@ The following options can be configured.
 
 * **static** defaults to `Static`
  * A Static instance that is used to serve the
-  socket.io client and it's dependencies. See
+  socket.io client and its dependencies. See
   [Static](https://github.com/LearnBoost/socket.io/blob/master/lib/static.js)
   for working implementation.
 
@@ -67,7 +67,7 @@ The following options can be configured.
  after a successful handshake.
 
 * **heartbeat timeout** defaults to `60` seconds
- * The timeout for the client when it should send a new heart beat to the
+ * The timeout for the client when it should send a new heartbeat to the
  server. This value is sent to the client after a successful handshake.
 
 * **heartbeat interval** defaults to `25` seconds
@@ -104,7 +104,7 @@ The following options can be configured.
  * Does Socket.IO need to send a minified build of socket.io.js.
 
 * **browser client etag** defaults to `false`
- * Does Socket.IO need to send a ETag header for the static requests.
+ * Does Socket.IO need to send an ETag header for the static requests.
 
 * **browser client gzip** defaults to `false`
  * Does Socket.IO need to GZIP the static files. This process is only done once
@@ -135,7 +135,7 @@ socket.set(key, value);
 > 1. `HTTPRequest` req The request object
 > 2. `HTTPResponse` res The response object
 > 
-> The client handle should take care of all the handling of requests, this
+> The client handler should take care of all the handling of requests, this
 > includes caching and error handling.
 
 ## Understanding the configure method
@@ -144,7 +144,7 @@ The Socket.IO configuration method mimics the same behavior that you might know
 from the Express web framework. It allows you to configure Socket.IO based on
 `NODE_ENV` environment flags such as _production_ and _development_.
 
-When the `configure()` is called without an environment flag it will run in
+When `configure()` is called without an environment flag it will run in
 every environment. Inside the configure function you can use the **set**,
 **enable** and **disable**. The example below will enable the Flashsocket and
 etag for `production` and only allow WebSocket connection when developing.
@@ -179,11 +179,11 @@ NODE_ENV=production node app.js
 
 ## Advised production settings
 
-Socket.IO is configured to make the development process easier, thats why
-certain settings like `browser client etag` is set to false by default. This
-will, for example prevent caching on the socket.io.js file.
+Socket.IO is configured to make the development process easier, that's why
+certain settings like `browser client etag` are set to false by default. This
+will, for example, prevent caching on the socket.io.js file.
 
-The following options advised to be set in production:
+The following options are advised to be set in production:
 
 ```js
 io.enable('browser client minification');  // send minified client
@@ -199,13 +199,13 @@ io.set('transports', [                     // enable all transports (optional if
 ]);
 ```
 
-Heroku has provided their own set of [recommended set of options](http://devcenter.heroku.com/articles/using-socket-io-with-node-js-on-heroku).
+Heroku has provided their own [recommended set of options](http://devcenter.heroku.com/articles/using-socket-io-with-node-js-on-heroku).
 
 ### Client
 
 * **resource** defaults to `socket.io`
-  * Note the subtile diff difference between the server, this is one is missing
-  a `/`. These 2 should be in sync with the server to prevent miss matches.
+  * Note the subtle diff difference between the server, this one is missing
+  a `/`. These 2 should be in sync with the server to prevent mismatches.
 
 * **connect timeout** defaults to `10000` ms
  * How long should Socket.IO wait before it aborts the connection attempt with
@@ -222,7 +222,7 @@ Heroku has provided their own set of [recommended set of options](http://devcent
  connection or timeout.
 
 * **reconnection delay** defaults to `500` ms
-  * The initial timeout to start a reconnect, this is increased using a
+  * The initial timeout to start a reconnect, this is increased using an
   exponential back off algorithm each time a new reconnection attempt has been
   made.
 
