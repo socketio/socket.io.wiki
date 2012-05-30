@@ -7,6 +7,7 @@
 * [Authorization and handshaking](https://github.com/LearnBoost/socket.io/wiki/Authorizing)
 * [Socket.IO and firewalls](https://github.com/LearnBoost/socket.io/wiki/Socket.IO-and-firewall-software)
 * [Exposed events](https://github.com/LearnBoost/socket.io/wiki/Exposed-events)
+* [Using rooms](https://github.com/LearnBoost/socket.io/wiki/Rooms)
 
 ### FAQ
 
