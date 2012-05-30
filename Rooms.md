@@ -2,7 +2,7 @@ Rooms allow simple partitioning of the connected clients. This allows events to 
 
 # Joining and Leaving
 
-Joining a named room is achieved by calling the room() function on a connected socket object.
+Joining a named room is achieved by calling the join() function on a connected socket object.
 
 `socket.join("room")`
 
