@@ -19,6 +19,7 @@ server {
   listen 80;
   server_name socket.myserver.com;
   location / {
+    proxy_http_version 1.1;
     proxy_pass http://localhost:3030;   # <-- this is where your Socket.io server is listening at
   }
 }
