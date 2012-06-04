@@ -1,6 +1,6 @@
 * [session-web-sockets](https://github.com/kazuyukitanimura/session-web-sockets) — Pass session to (Socket.IO-node) in a secure manner.
 * [socket-logger](https://github.com/saikat/socket-logger/) — JSON-parsable logs for Socket.IO that can push log messages to a client over Socket.IO.
-* [node-rpc-socket.io](https://github.com/Tronix117/node-rpc-socket.io) — socket.io addon, add a full client/server implementation of JSON-RPC
+* [node-rpc-socket.io](https://github.com/Tronix117/node-rpc-socket.io) — socket.io addon, add a full client/server implementation of JSON-RPC, warning: works only with socket.io v0.6 (not maintained anymore)
 * [node-socket.io-client](https://github.com/fantasticmf/node-socket.io-client) — Node.js implementation of the Socket.IO client libraries
 * [node2node-socket.io](https://github.com/dotmaster/node2node-socket.io) — A node2node transport and client for socket.io
 * [websocket.MQ](https://github.com/networkimprov/websocket.MQ) — Reliable message queue server accessible via websockets, socket.IO, etc
