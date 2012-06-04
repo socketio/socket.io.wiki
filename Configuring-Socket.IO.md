@@ -20,6 +20,15 @@ The following options can be configured.
   on a single process. If you want to scale to multiple process and / or
   multiple servers you can use our `RedisStore` which uses the Redis NoSQL
   database as man in the middle.
+  
+  Example:
+  ```javascript
+var RedisStore = require('socket.io/lib/stores/redis'),
+  pub    = redis.createClient()
+  sub    = redis.createClient()
+  client = redis.createClient();
+io.set('store', new RedisStore({redisPub:pub,redisSub:sub, redisClient:client}));
+  ```
 
 * **logger** defaults to `Logger`
  * A logger instance that is used to output
