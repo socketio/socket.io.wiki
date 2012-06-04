@@ -48,7 +48,7 @@
 * **Perl**
   * [vti/pocketio](https://github.com/vti/pocketio)
 * **Go**
-  * [davis/go-socket.io](https://github.com/davis/go-socket.io) (Currently not compatible with 0.7+)
+  * [davies/go-socket.io](https://github.com/davies/go-socket.io) (Currently not compatible with 0.7+)
 * **Python**
   * [MrJoes/tornadio2](https://github.com/MrJoes/tornadio2) (0.7+)
   * [MrJoes/tornadio](https://github.com/MrJoes/tornadio) (0.6)
