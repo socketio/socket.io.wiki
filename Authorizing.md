@@ -11,8 +11,8 @@ understand the handshaking process.
 
 ## Handshaking
 When a client wants to establish a persistent real time connection with the
-Socket.IO server it needs to start a handshaking processing. The handshake is
-initiated with either a XHR request or JSONP request (for cross domain
+Socket.IO server it needs to start a handshaking process. The handshake is
+initiated with either an XHR request or a JSONP request (for cross domain
 requests).
 
 When the server receives a connection it will start gathering data from the
