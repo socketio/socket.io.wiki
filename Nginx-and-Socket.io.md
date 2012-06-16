@@ -10,7 +10,9 @@ Jonathan Leppert has an article on how to use the Nginx `tcp_proxy` module to wo
 Socket.io and Nginx 1.1
 -----------------------
 
-Nginx 1.1.21+, has support for proxying HTTP/1.1 connections. Simply use `proxy_pass`.
+Nginx 1.1, has support for proxying HTTP/1.1 connections. Simply use `proxy_pass`.
+
+*NOTE*: At time of writing (v1.1.21), Nginx 1.1 still can't support web sockets.
 
 ``` nginx
 server {
