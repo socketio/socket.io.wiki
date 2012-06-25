@@ -3,7 +3,7 @@ Socket.IO has support for 2 different authorization methods. Authorization
 can be applied globally which will be done during the initialization /
 handshaking process or it can be done per namespace.
 
-Global authorization can be used together or independent from each
+Global and namespace level authorisation can be used together or independent from each
 other. The only thing they have in common is the `handshakeData` object. The
 data object is generated with the request data from the handshake. So to have a
 better understanding of how to work with authorization you first need to
