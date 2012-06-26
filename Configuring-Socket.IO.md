@@ -23,7 +23,7 @@ The following options can be configured.
   
   Example:
   ```javascript
-var RedisStore = require('socket.io/lib/stores/redis'),
+var RedisStore = require('socket.io/lib/stores/redis')
   , pub    = redis.createClient()
   , sub    = redis.createClient()
   , client = redis.createClient();
