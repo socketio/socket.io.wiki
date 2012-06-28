@@ -4,5 +4,5 @@
 * [node-socket.io-client](https://github.com/fantasticmf/node-socket.io-client) — Node.js implementation of the Socket.IO client libraries
 * [node2node-socket.io](https://github.com/dotmaster/node2node-socket.io) — A node2node transport and client for socket.io
 * [websocket.MQ](https://github.com/networkimprov/websocket.MQ) — Reliable message queue server accessible via websockets, socket.IO, etc
-
+* [socket.io-mongo](https://github.com/kof/socket.io-mongo) MongoDB store for socket.io, using capped collection and tailable cursors.
 
