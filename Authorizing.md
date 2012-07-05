@@ -28,9 +28,9 @@ request that might be needed later. This is done for two reasons:
 
 The `handshakeData` object contains the following information:
 
-```json
+```javascript
 {
- , headers: req.headers       // <Object> the headers of the request 
+   headers: req.headers       // <Object> the headers of the request 
  , time: (new Date) +''       // <String> date time of the connection
  , address: socket.address()  // <Object> remoteAddress and remotePort object
  , xdomain: !!headers.origin  // <Boolean> was it a cross domain request?
