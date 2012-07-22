@@ -59,3 +59,6 @@
   * [markjeee/Socket.IO-rack](https://github.com/markjeee/Socket.IO-rack)
 * **Flash**
   * [simb/FlashSocket.IO](https://github.com/simb/FlashSocket.IO)
+* **Haxe**
+  * [cloudshift/hx-node](https://github.com/cloudshift/hx-node)
+  * [dionjwa/nodejs_externs](https://github.com/dionjwa/nodejs_externs)
