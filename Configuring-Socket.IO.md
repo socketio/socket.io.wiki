@@ -69,7 +69,7 @@ io.set('store', new RedisStore({
  detailed information.
 
 * **log level** defaults to `3`
- * The amount of detail that the server should output to the logger. 
+ * The amount of detail that the server should output to the logger.
  * 0 - error
  * 1 - warn
  * 2 - info
