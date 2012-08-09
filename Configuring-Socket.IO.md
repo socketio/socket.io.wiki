@@ -123,6 +123,9 @@ io.set('store', new RedisStore({
 * **browser client etag** defaults to `false`
  * Does Socket.IO need to send an ETag header for the static requests.
 
+* **browser client expires** defaults to `315360000`
+ * Adds a `Cache-Control: private, x-gzip-ok="", max-age=31536000` header to static requests, but only if the file is requested with a version number like `/socket.io/socket.io.v0.9.9.js`.
+
 * **browser client gzip** defaults to `false`
  * Does Socket.IO need to GZIP the static files. This process is only done once
  and the computed output is stored in memory. So we don't have to spawn a
