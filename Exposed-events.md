@@ -18,7 +18,7 @@ On the client, assuming `var socket = io.connect(host, options)`,
  - `socket.on('disconnect', function () {})` - "disconnect" is emitted when the socket disconnected
  - `socket.on('connect_failed', function () {})` - "connect_failed" is emitted when socket.io fails to establish a connection to the server and has no more transports to fallback to.
  - `socket.on('error', function () {})` - "error" is emitted when an error occurs and it cannot be handled by the other event types.
- - `socket.on('message', function (message, callback) {})` - "message" is emitted when a message sent which socket.send is received. message is the sent message, and callback is an optional acknowledgement function.
+ - `socket.on('message', function (message, callback) {})` - "message" is emitted when a message sent witch socket.send is received. message is the sent message, and callback is an optional acknowledgement function.
  - `socket.on('anything', function(data, callback) {})` - "anything" can be any event except for the reserved ones.  data is data, and callback can be used to send a reply.
  - `socket.on('reconnect_failed', function () {})` - "reconnect_failed" is emitted when socket.io fails to re-establish a working connection after the connection was dropped.  
  - `socket.on('reconnect', function () {})` - "reconnect" is emitted when socket.io successfully reconnected to the server.
