@@ -1,4 +1,4 @@
-#  1
+# Messaging
 Sending messages is one of the most important aspects of working with Socket.IO.
 
 ## Message flags
