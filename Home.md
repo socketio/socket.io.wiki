@@ -45,6 +45,8 @@
   * [ignacio/LuaNode-Socket.IO](https://github.com/ignacio/LuaNode-Socket.IO)
 * **Objective-C**
   * [pkyeck/socket.IO-objc](https://github.com/pkyeck/socket.IO-objc)
+* **C++**
+  * [ebshimizu/socket.io-clientpp](https://github.com/ebshimizu/socket.io-clientpp)
 * **Perl**
   * [vti/pocketio](https://github.com/vti/pocketio)
 * **Go**
