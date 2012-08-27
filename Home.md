@@ -41,6 +41,7 @@
   * [Ovea/Socket.IO-Java](https://github.com/Ovea/Socket.IO-Java)
   * [Gottox/socket.io-java-client](https://github.com/Gottox/socket.io-java-client)
   * [yongboy/socketio-netty](http://code.google.com/p/socketio-netty/) (Currently compatible with 0.9+)
+  * [c58/gnisio](https://bitbucket.org/c58/gnisio) (GWT integration, Compatible with 0.9+)
 * **Lua**
   * [ignacio/LuaNode-Socket.IO](https://github.com/ignacio/LuaNode-Socket.IO)
 * **Objective-C**
