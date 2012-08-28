@@ -37,6 +37,7 @@
 * **Android**
   * [koush/android-websockets](https://github.com/koush/android-websockets)
 * **Java**
+  * [keesun/mod-socket-io](https://github.com/keesun/mod-socket-io) (Vert.x module, Currently compatible with 0.9+)
   * [ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
   * [Ovea/Socket.IO-Java](https://github.com/Ovea/Socket.IO-Java)
   * [Gottox/socket.io-java-client](https://github.com/Gottox/socket.io-java-client)
