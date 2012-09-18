@@ -33,7 +33,7 @@ io.set('store', new RedisStore({
 , redisClient : client
 }));
   ```
-
+`createClient(port, hostname, options)`
 * **logger** defaults to `Logger`
  * A logger instance that is used to output
   log information. See
