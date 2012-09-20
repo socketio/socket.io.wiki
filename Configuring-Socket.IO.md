@@ -78,7 +78,7 @@ io.set('store', new RedisStore({
 * **log color** defaults to `true`
  * Whether to color the log type when output to the logger.
 
-* **close timeout** defaults to `25` seconds
+* **close timeout** defaults to `60` seconds
  * The timeout for the client, when it closes the connection it still X amounts
  of seconds to do re open of the connection. This value is sent to the client
  after a successful handshake.
