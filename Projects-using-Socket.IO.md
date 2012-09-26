@@ -24,3 +24,4 @@
 * [Spike Engine](http://www.spike-engine.com) A real-time client-server solution for .NET developers.
 * [BuracoON](http://itunes.apple.com/us/app/buracoon/id510511034?mt=8) A Phonegap/iOS card game played in Brazil and Italy.
 * [Monopolia](http://monopolia.acidvalue.com) HTML5 multiplayer online game.
+* [Story Point Team Poker](http://teampoker.jit.su) A realtime agile planning web app powered by HTML5 WebSocket and nodejs/Socket.IO.
