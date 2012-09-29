@@ -45,7 +45,7 @@ A good bug report should contain the following information. This will help us wi
 
 The best way to create patches or improve the code is to fork the project on Github (see [forking](http://help.github.com/fork-a-repo/)).
 
-Than the best way to create a patch is to create a new branch in your repository where you make the changes. This allows you to create different pull requests for different issues:
+The best way to create a patch is to create a new branch in your repository where you make the changes. This allows you to create different pull requests for different issues:
 
 ```
 git branch <branchname>
@@ -54,7 +54,7 @@ git checkout <branchname>
 
 Where `<branchname>` is the name of the branch your creating. I usually name it `bug/000` so I know that the branch is used to fix a bug for issue #000.
 
-Once you have created the a patch for the issue you should always run the test suite. There are [Makefiles](http://en.wikipedia.org/wiki/Make_%28software%29) in the root of the repositories.
+Once you have created the a patch for the issue, you should always run the test suite. There are [Makefiles](http://en.wikipedia.org/wiki/Make_%28software%29) in the root of the repositories.
 
 ### Running tests for Socket.IO
 
@@ -88,17 +88,17 @@ When you add a new test you need to modify the `/suppport/testrunner/app.js` by 
 
 ### Style guide
 
-When you are working on the Socket.IO source code it would be wise to follow our code style guide. Here is a small summary of code styles that we are currently using Socket.IO, following these will make it more likely that your pull request will be accepted:
+When you are working on the Socket.IO source code, it would be wise to follow our code style guide. Here is a small summary of code styles that we are currently using Socket.IO, following these will make it more likely that your pull request will be accepted:
 
 * When indenting the code use spaces instead of tabs. The indent should be 2 spaces.
 * The maximum length of one line of code should be limited to 85 chars.
 * All functions should be documented with the JSDoc syntax, with one blank line above and under the comment block.
-* Place variables where they make sense, if you define allot them use a comma first style.
+* Place variables where they make sense, if you define a lot of them, use a comma-first style.
 * Line breaks should not be indented.
 * Use the dot notation to access properties in an object, except for variables and breaking properties.
 * Arrays and objects should be defined using object literals.
 * The keys in objects should be defined without quotes, unless it's a keyword.
-* If a object definitions spans multiple lines the first key should indented with 4 spaces and the rest of keys should use a comma first style.
+* If a object definitions spans multiple lines the first key should indented with 4 spaces and the rest of keys should use a comma-first style.
 * Use single quotes instead of double quotes.
 * Don't extend native prototypes.
 
@@ -106,7 +106,7 @@ There are probably a few more things here and there, so just checkout the style 
 
 ## Wiki
 
-Creating new wiki's or updating existing wiki's is a great way to contribute to Socket.IO. There is no such thing as to much documentation. Working on wiki's is allot easier than forking a repository as you can just get started directly by pressing the `edit page` button at the top of a page.
+Creating new wiki's or updating existing wiki's is a great way to contribute to Socket.IO. There is no such thing as too much documentation. Working on wiki's is a lot easier than forking a repository as you can just get started directly by pressing the `edit page` button at the top of a page.
 
 There enough subjects to be covered:
 
