@@ -117,7 +117,7 @@ io.sockets.on('connection', function (socket) {
 ```
 
 ##How does the client handle the global authorization
-When the authorization fails on the client side your can listen for the `error`
+When the authorization fails on the client side you can listen for the `error`
 event on the socket. You can also listen for that on the namespace, but there
 more error messages emitted there that could be related to errors in your
 namespace and not to the connection of socket.
