@@ -253,7 +253,7 @@ Heroku has provided their own [recommended set of options](http://devcenter.hero
   * How many times should Socket.IO attempt to reconnect with the server after a
   a dropped connection. After this we will emit the `reconnect_failed` event.
 
-* **sync disconnect on unload** defaults to `true`
+* **sync disconnect on unload** defaults to `false`
  * Do we need to send a disconnect packet to server when the browser unloads.
 
 * **auto connect** defaults to `true`
