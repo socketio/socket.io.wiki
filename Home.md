@@ -51,6 +51,8 @@
   * [pkyeck/socket.IO-objc](https://github.com/pkyeck/socket.IO-objc)
 * **C++**
   * [ebshimizu/socket.io-clientpp](https://github.com/ebshimizu/socket.io-clientpp)
+* **QT QML
+  * [misterion/qml-websocket](https://github.com/misterion/qml-websocket)
 * **Perl**
   * [vti/pocketio](https://github.com/vti/pocketio)
 * **Go**
