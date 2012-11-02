@@ -69,3 +69,7 @@
   * [simb/FlashSocket.IO](https://github.com/simb/FlashSocket.IO)
 * **Haxe**
   * [dionjwa/nodejs_externs](https://github.com/dionjwa/nodejs_externs)
+* **PHP**
+  * [Elephant.io](https://github.com/wisembly/elephant.io)
+* **.NET**
+  * [SocketIO4Net.Client](https://socketio4net.codeplex.com/)
