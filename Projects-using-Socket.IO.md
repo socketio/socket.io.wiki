@@ -28,3 +28,4 @@
 * [Story Point Team Poker](http://teampoker.jit.su) A realtime agile planning web app powered by HTML5 WebSocket and nodejs/Socket.IO.
 * [TEOTI - The End Of The Internet](http://www.teoti.co.uk) A modernised forum using chat based system to give live posts, chat messages and private messages in conjunction with static content pulled from PHP and MySQL. 
 * [Kiwi IRC](https://kiwiirc.com) A fully-featured web-based IRC client
+* [World Kirinsan](http://world.kirinsan.org) Everyone's kirinsan.
