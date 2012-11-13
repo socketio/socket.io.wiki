@@ -23,6 +23,7 @@
 * [Varnish and Socket.IO](https://github.com/LearnBoost/socket.io/wiki/Varnish-and-Socket.IO)
 * [Socket.IO Express and Sessions](http://www.danielbaulig.de/socket-ioexpress/)
 * [Socket.IO on Clouds](https://github.com/pubnub/pubnub-api/tree/master/socket.io)
+* [Authorization with Passport.js and Socket.IO](https://github.com/jfromaniello/passport.socketio)
 
 ### Presentations and slides
 
