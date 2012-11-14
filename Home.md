@@ -74,3 +74,5 @@
   * [Elephant.io](https://github.com/wisembly/elephant.io)
 * **.NET**
   * [SocketIO4Net.Client](https://socketio4net.codeplex.com/)
+* **C++/Win32**
+  * [Caloris](https://github.com/RheaStrike/Caloris)
