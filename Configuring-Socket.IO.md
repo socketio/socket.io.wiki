@@ -210,7 +210,11 @@ io.enable('browser client minification');  // send minified client
 io.enable('browser client etag');          // apply etag caching logic based on version number
 io.enable('browser client gzip');          // gzip the file
 io.set('log level', 1);                    // reduce logging
-io.set('transports', [                     // enable all transports (optional if you want flashsocket)
+
+// enable all transports (optional if you want flashsocket support, please note that some hosting
+// providers do not allow you to create servers that listen on a port different than 80 or their
+// default port)
+io.set('transports', [
     'websocket'
   , 'flashsocket'
   , 'htmlfile'
@@ -219,7 +223,9 @@ io.set('transports', [                     // enable all transports (optional if
 ]);
 ```
 
-Heroku has provided their own [recommended set of options](http://devcenter.heroku.com/articles/using-socket-io-with-node-js-on-heroku).
+Heroku has provided their own [recommended set of options](http://devcenter.heroku.com/articles/using-socket-io-with-node-js-on-heroku) because they do not support WebSockets unlike other hosting services.
+
+If you are using a hosting provider that doesn't allow you start servers other then on port 80 or the provided port and you still want to support flashsockets you can set the `flash policy port` to `0`. This will instruct the `policyfile` server to only serve inline policy file requests over your supplied HTTP server. This affect the the initial connection time because the flash player will still search for a dedicated policy file server before it falls back to requesting the policy file inline over the supplied connection.
 
 ### Client
 
