@@ -27,6 +27,7 @@ var RedisStore = require('socket.io/lib/stores/redis')
   , pub    = redis.createClient()
   , sub    = redis.createClient()
   , client = redis.createClient();
+
 io.set('store', new RedisStore({
   redisPub : pub
 , redisSub : sub
