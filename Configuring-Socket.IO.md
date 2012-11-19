@@ -226,7 +226,17 @@ io.set('transports', [
 
 Heroku has provided their own [recommended set of options](http://devcenter.heroku.com/articles/using-socket-io-with-node-js-on-heroku) because they do not support WebSockets unlike other hosting services.
 
-If you are using a hosting provider that doesn't allow you start servers other then on port 80 or the provided port and you still want to support flashsockets you can set the `flash policy port` to `0`. This will instruct the `policyfile` server to only serve inline policy file requests over your supplied HTTP server. This affect the the initial connection time because the flash player will still search for a dedicated policy file server before it falls back to requesting the policy file inline over the supplied connection.
+If you are using a hosting provider that doesn't allow you start servers other then on port 80 or the provided port and you still want to support flashsockets you can set the `flash policy port` to `-1` before you set the transports option.
+
+```js
+var io = require('socket.io').listen(80, {
+  'flash policy port': -1
+});
+
+io.set('transports', ['websocket', 'flashsocket']);
+```
+
+This will instruct the `policyfile` server to only serve inline policy file requests over your supplied HTTP server. This affect the the initial connection time because the flash player will still search for a dedicated policy file server before it falls back to requesting the policy file inline over the supplied connection.
 
 ### Client
 
