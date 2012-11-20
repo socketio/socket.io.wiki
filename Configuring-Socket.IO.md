@@ -34,6 +34,27 @@ io.set('store', new RedisStore({
 , redisClient : client
 }));
   ```
+
+  If your Redis server uses a password, you must auth the client objects ahead of time, and you **must** pass in the redis module you used to create those clients as an option to the RedisStore constructor:
+
+  ```javascript
+var RedisStore = require('socket.io/lib/stores/redis')
+  , pub    = redis.createClient()
+  , sub    = redis.createClient()
+  , client = redis.createClient();
+
+pub.auth(password, function (err) { if (err) throw err; });
+sub.auth(password, function (err) { if (err) throw err; });
+client.auth(password, function (err) { if (err) throw err; });
+
+io.set('store', new RedisStore({
+  redis    : redis
+, redisPub : pub
+, redisSub : sub
+, redisClient : client
+}));
+  ```
+
 `createClient(port, hostname, options)`
 * **logger** defaults to `Logger`
  * A logger instance that is used to output
