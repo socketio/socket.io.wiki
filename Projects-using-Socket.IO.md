@@ -11,7 +11,7 @@
 * [DigitalFoosball](http://digitalfoosball.com/) The world's first digital foosball table // using latest HTML5/CSS3, JavaScript, NodeJS, CouchDB,… See our [Github](https://github.com/sinnerschrader/digitalfoosball) Project
 * [peepo.com](http://www.peepo.com) live comments, diagrams and chat in HTML5, as you play the ancient game of Go, against the open-source Go engine: [pachi](http://repo.or.cz/w/pachi.git).
 * [sociowriter.com](http://sociowriter.com) A platform for people to write stories together in a collaborative community manner.
-* [Etherpad Lite](https://github.com/pita/etherpad-lite) A much leighter Etherpad based on node.js
+* [Etherpad Lite](https://github.com/ether/etherpad-lite) Etherpad lite based on node.js
 * [Blaggart](http://beta.blaggart.com) Real-time pixel graffiti on an infinite canvas.
 * [ShareJS](https://github.com/josephg/ShareJS) A library for making realtime collaborative web apps
 * [ASLville](http://aslville.com) A web application for chatting with pseudo-random strangers.
