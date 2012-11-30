@@ -7,7 +7,6 @@
 * [Space invaders] (http://www.webdigi.co.uk/fun/space/) Play space invaders with iPhone/iPad as the controller.
 * [SendGrid Playlist] (http://playlist.sendgriddemos.com/) This demo app shows how it is possible to create a social playlist that is entirely powered by email using SendGrid and Rdio. It is powered by Node.js and made real-time by socket.io.  [Github] (https://github.com/theycallmeswift/playlist.sendgriddemos.com) project by Swift.
 * [Lucky Orange](http://www.luckyorange.com) Real Time Analytics, Visitor Map, Live Visitor Recordings, Live Chat, Heatmaps, polls and more.
-* [Pega.IO](http://github.com/Gootch/pega.io) Dead simple pub/sub using Socket.IO. Use HTTP POST to push messages out to connected clients (from any back-end)
 * [meetbymaps.com](http://meetbymaps.com) Mixes facebook and google maps to create a realtime geo-social network.Chat between users and other like events, point of interest, etc.In Your position will be placed a marker that follows your movements.
 * [DigitalFoosball](http://digitalfoosball.com/) The world's first digital foosball table // using latest HTML5/CSS3, JavaScript, NodeJS, CouchDB,… See our [Github](https://github.com/sinnerschrader/digitalfoosball) Project
 * [peepo.com](http://www.peepo.com) live comments, diagrams and chat in HTML5, as you play the ancient game of Go, against the open-source Go engine: [pachi](http://repo.or.cz/w/pachi.git).
