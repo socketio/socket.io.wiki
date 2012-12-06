@@ -99,7 +99,7 @@ io.set('store', new RedisStore({
  * 2 - info
  * 3 - debug
 
-* **log color** defaults to `true`
+* **log colors** defaults to `true`
  * Whether to color the log type when output to the logger.
 
 * **close timeout** defaults to `60` seconds
