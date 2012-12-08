@@ -1,6 +1,6 @@
 # Articles
 
-## Load balancing
+## Load balancing & Scalability
 
 - Socket.IO with Varnish
 - Socket.IO with Amazon Elastic Load Balancer (ELB)
