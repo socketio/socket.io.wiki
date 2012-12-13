@@ -32,7 +32,7 @@ A list of all rooms can be found by looking in `io.sockets.manager.rooms`. This 
 
 ## Clients in a room
 
-If you want a list of clients in a particular room, call `io.sockets.clients('room')`. This will return the socket IDs of all clients in the room.
+If you want a list of clients in a particular room, call `io.sockets.clients('room')`. This will return Socket instances of all clients in the room.
 
 ## Rooms a client has joined
 
