@@ -259,7 +259,7 @@ var io = require('socket.io').listen(80, {
 io.set('transports', ['websocket', 'flashsocket']);
 ```
 
-This will instruct the `policyfile` server to only serve inline policy file requests over your supplied HTTP server. This affect the the initial connection time because the flash player will still search for a dedicated policy file server before it falls back to requesting the policy file inline over the supplied connection.
+This will instruct the `policyfile` server to only serve inline policy file requests over your supplied HTTP server. This affect to the initial connection time because the flash player will still search for a dedicated policy file server before it falls back to requesting the policy file inline over the supplied connection.
 
 ### Client
 
