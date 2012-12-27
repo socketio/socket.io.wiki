@@ -24,6 +24,10 @@ Emitting an event to all clients in a particular room
 
 `io.sockets.in('room').emit('event_name', data)`
 
+Emitting an event to all clients in a namespace of a particular room
+
+`io.of('namespace').in('room').emit('event_name', data)`
+
 # Getting information about rooms
 
 ## All rooms
@@ -33,6 +37,8 @@ A list of all rooms can be found by looking in `io.sockets.manager.rooms`. This 
 ## Clients in a room
 
 If you want a list of clients in a particular room, call `io.sockets.clients('room')`. This will return Socket instances of all clients in the room.
+
+For namespaces call `io.of('namespace').clients('room')`
 
 ## Rooms a client has joined
 
