@@ -76,4 +76,4 @@
 * **C++/Win32**
   * [Caloris](https://github.com/RheaStrike/Caloris)
 * **unity3d**
-  * [Unity3d](https://github.com/NetEase/UnitySocketIO)
+  * [Unity3d.client](https://github.com/NetEase/UnitySocketIO)
