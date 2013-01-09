@@ -75,3 +75,5 @@
   * [SocketIO4Net.Client](https://socketio4net.codeplex.com/)
 * **C++/Win32**
   * [Caloris](https://github.com/RheaStrike/Caloris)
+* **unity3d**
+  * [Unity3d](https://github.com/NetEase/UnitySocketIO)
