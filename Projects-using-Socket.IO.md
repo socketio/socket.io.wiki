@@ -1,6 +1,7 @@
 -This is a list of open source projects that leverage Socket.IO. This is exclusively for apps and plugins that are ready-to-use (eg: a chat program).
 
 
+* [Collabshot] (http://collabshot.com) Real time collaborative screenshot and images annotations, notes and chat.
 * [Collaborative poetry] (http://poesiacolaborativa.com) Collaborative and interactive real-time web app
 * [Yaecron Galaxy] (http://yaecron.yhoko.com) HTML5-based space exploring, fighting and building game.
 * [Space invaders] (http://www.webdigi.co.uk/fun/space/) Play space invaders with iPhone/iPad as the controller.
