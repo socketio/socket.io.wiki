@@ -30,6 +30,7 @@
 * [nodeconf 2011 (slides)](http://cl.ly/0B0C3f133K1m3j422n0K)
 * [camp.nodejs 2010 (video)](http://camp.nodejs.org/videos/session-06_socketio_workshop-guillermo_rauch.html)
 * [socket.io-pubnub 2012 (videos)](http://vimeo.com/pubnub)
+* [dotJS 2012 (video)](https://www.youtube.com/watch?v=pgJUHhWlds0)
 
 ### In other languages
 
