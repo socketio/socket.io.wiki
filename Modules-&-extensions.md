@@ -1,3 +1,4 @@
+* [session.socket.io (SessionSockets)](https://github.com/functioncallback/session.socket.io) — Connect middleware sessions in socket.io
 * [session-web-sockets](https://github.com/kazuyukitanimura/session-web-sockets) — Pass session to (Socket.IO-node) in a secure manner.
 * [socket-logger](https://github.com/saikat/socket-logger/) — JSON-parsable logs for Socket.IO that can push log messages to a client over Socket.IO.
 * [websocket.MQ](https://github.com/networkimprov/websocket.MQ) — Reliable message queue server accessible via websockets, socket.IO, etc
