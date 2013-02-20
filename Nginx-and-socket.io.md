@@ -5,3 +5,6 @@ Although NGINX 1.2 includes support for HTTP 1.1 protocol, it still does not sup
 In the meantime, you can use some node.js based proxy or generic proxy like HAProxy or Varnish.
 
 check out https://github.com/yaoweibin/nginx_tcp_proxy_module it's 3rd party 
+
+**Update: Feb 20 2013**
+"[NGINX Announces Support for WebSocket Protocol](http://nginx.com/news/nginx-websockets.html)"
