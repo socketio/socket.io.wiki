@@ -8,3 +8,6 @@ check out https://github.com/yaoweibin/nginx_tcp_proxy_module it's 3rd party
 
 **Update: Feb 20 2013**
 "[NGINX Announces Support for WebSocket Protocol](http://nginx.com/news/nginx-websockets.html)"
+
+**Update: Feb 23 2013**
+I (@chrislea) have Nginx packages of 1.3.13 (and will maintain new versions as they come out) for Ubuntu here: http://bit.ly/e6De6N. I also have written a very short tutorial of how to configure Nginx for WebSockets here: http://wp.me/p2RR6b-1r.
