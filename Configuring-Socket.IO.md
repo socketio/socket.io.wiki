@@ -221,13 +221,13 @@ The following example will set the `NODE_ENV` flag to _production_.
 NODE_ENV=production node app.js
 ```
 
-## Advised production settings
+## Recommended production settings
 
 Socket.IO is configured to make the development process easier, that's why
 certain settings like `browser client etag` are set to false by default. This
 will, for example, prevent caching on the socket.io.js file.
 
-The following options are advised to be set in production:
+The following options are recommended to be set in production:
 
 ```js
 io.enable('browser client minification');  // send minified client
