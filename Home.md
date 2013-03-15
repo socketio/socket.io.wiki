@@ -52,6 +52,8 @@
   * [ignacio/LuaNode-Socket.IO](https://github.com/ignacio/LuaNode-Socket.IO)
 * **Objective-C**
   * [pkyeck/socket.IO-objc](https://github.com/pkyeck/socket.IO-objc)
+* **C**
+  * [yongboy/c_socket.io_server](https://github.com/yongboy/c_socket.io_server)((Currently compatible with 0.9+, in development))
 * **C++**
   * [ebshimizu/socket.io-clientpp](https://github.com/ebshimizu/socket.io-clientpp)
 * **QT QML**
