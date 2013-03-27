@@ -25,3 +25,4 @@
 * [Kiwi IRC](https://kiwiirc.com) A fully-featured web-based IRC client
 * [World Kirinsan](http://world.kirinsan.org) Everyone's kirinsan.
 * [Matisse](http://www.thematisse.org/) Realtime collaaborative wireframing and whiteboarding system
+* [___wildcards](http://www.wildcardsgame.com/) A party game for horrible people based on the original "Cards Against Humanity".
