@@ -9,3 +9,4 @@
 * [node-rpc-socket.io](https://github.com/Tronix117/node-rpc-socket.io) — socket.io addon, add a full client/server implementation of JSON-RPC, warning: works only with socket.io v0.6 (not maintained anymore)
 * [node-socket.io-client](https://github.com/LearnBoost/Socket.IO-node-client) — Node.js implementation of the Socket.IO client libraries
 * [node2node-socket.io](https://github.com/dotmaster/node2node-socket.io) — A node2node transport and client for socket.io
+* [socket.io-proxy](https://github.com/ymx/socket.io-proxy) — A socket.io client for node.js that can connect through a proxy server
