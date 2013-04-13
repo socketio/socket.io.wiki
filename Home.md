@@ -42,7 +42,8 @@
   * [yrashk/socket.io-erlang](https://github.com/yrashk/socket.io-erlang)
   * [yongboy/erlang-scoketio](https://code.google.com/p/erlang-scoketio/) (Compatible with 0.9+)
 * **Android**
-  * [koush/android-websockets](https://github.com/koush/android-websockets)
+  * [koush/AndroidAsync](https://github.com/koush/AndroidAsync#androidasync-also-supports-socketio)
+  * [koush/android-websockets (Deprecated)](https://github.com/koush/android-websockets)
 * **Java**
   * [ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
   * [Ovea/Socket.IO-Java](https://github.com/Ovea/Socket.IO-Java)
