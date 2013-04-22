@@ -160,7 +160,7 @@ io.of('/private').authorization(function (handshakeData, callback) {
 });
 ```
 
-##How the client handle the namespace authorization
+##How does the client handle the namespace authorization
 Failed authorizations are handled a bit differently than global authorization
 requests. Instead of emitting an `error` event we emit a `connect_failed`
 event. But when the authorization passes the `connect` event will be emitted
