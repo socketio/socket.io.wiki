@@ -26,3 +26,5 @@
 * [World Kirinsan](http://world.kirinsan.org) Everyone's kirinsan.
 * [Matisse](http://www.thematisse.org/) Realtime collaaborative wireframing and whiteboarding system
 * [___wildcards](http://www.wildcardsgame.com/) A party game for horrible people based on the original "Cards Against Humanity".
+* [pinitto.me](https://pinitto.me) An open-source realtime infinite virtual corkboard - used for task management, sprint planning, etc
+* [XMPP For the Web (XMPP-FTW)](https://xmpp-ftw.jit.su) A translation proxy server which allows you to use the power of XMPP over a websocket but in JSON format.
