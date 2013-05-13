@@ -21,6 +21,7 @@
 * [HAProxy and Socket.IO](http://stackoverflow.com/questions/4360221/haproxy-websocket-disconnection/4737648#4737648) ([with SSL](http://www.exratione.com/2012/12/websockets-over-ssl-haproxy-nodejs-nginx/))
 * [Varnish and Socket.IO](https://github.com/LearnBoost/socket.io/wiki/Varnish-and-Socket.IO)
 * [Socket.IO Express and Sessions](http://www.danielbaulig.de/socket-ioexpress/)
+* [Compartilhando Sessions entre Socket.IO e Express (Brazilian Portuguese)](http://www.udgwebdev.com/nodejs-express-socketio-e-sessions/)
 * [Socket.IO Express and Sessions via session.socket.io (SessionSockets)](https://github.com/functioncallback/session.socket.io)
 * [Socket.IO on Clouds](https://github.com/pubnub/pubnub-api/tree/master/socket.io)
 * [Authorization with Passport.js and Socket.IO](https://github.com/jfromaniello/passport.socketio)
