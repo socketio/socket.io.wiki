@@ -25,7 +25,7 @@
 * [Socket.IO Express and Sessions via session.socket.io (SessionSockets)](https://github.com/functioncallback/session.socket.io)
 * [Socket.IO on Clouds](https://github.com/pubnub/pubnub-api/tree/master/socket.io)
 * [Authorization with Passport.js and Socket.IO](https://github.com/jfromaniello/passport.socketio)
-* [Real time chat with Socket.io and ExpressJS](http://krasimirtsonev.com/blog/article/Real-time-chat-with-NodeJS-Socketio-and-ExpressJS)
+* [Real time game with NodeJS and Socket.io](http://krasimirtsonev.com/blog/article/Real-time-chat-with-NodeJS-Socketio-and-ExpressJS)
 * [Node.js para leigos - Explorando Real-time (Brazilian Portuguese)](http://udgwebdev.com/node-js-para-leigos-explorando-real-time)
 * [Real-time com Socket.IO no Node.js (Brazilian Portuguese)](http://udgwebdev.com/real-time-com-socket-io-no-nodejs)
 
