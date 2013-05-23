@@ -23,6 +23,7 @@
 * [Story Point Team Poker](http://teampoker.ap01.aws.af.cm/) A realtime agile planning web app powered by HTML5 WebSocket and nodejs/Socket.IO.
 * [TEOTI - The End Of The Internet](http://www.teoti.co.uk) A modernised forum using chat based system to give live posts, chat messages and private messages in conjunction with static content pulled from PHP and MySQL. 
 * [Kiwi IRC](https://kiwiirc.com) A fully-featured web-based IRC client
+* [Manuel Villing Portfolio](http://manuelvilling.de/en/) Realtime updating Portfoliopage depending on the changes recognised by the phone
 * [World Kirinsan](http://world.kirinsan.org) Everyone's kirinsan.
 * [Matisse](http://www.thematisse.org/) Realtime collaaborative wireframing and whiteboarding system
 * [___wildcards](http://www.wildcardsgame.com/) A party game for horrible people based on the original "Cards Against Humanity".
