@@ -17,7 +17,6 @@
 * [Top Hat Monocle](http://www.tophatmonocle.com) A real-time classroom interaction tool.
 * [NodeaSnake] (http://www.ymutlu.com/experiment/nodeasnake/) NodeaSnake multiplayer snake game.
 * [Hangout Canopy] (http://hangoutcanopy.com) Google Chrome extension that creates a real-time stream of Hangouts.
-* [MileWise] (http://milewise.com) Search engine for frequent fliers.
 * [Flowdock](http://www.flowdock.com) Flowdock, team inbox with chat
 * [Spike Engine](http://www.spike-engine.com) A real-time client-server solution for .NET developers.
 * [Story Point Team Poker](http://teampoker.ap01.aws.af.cm/) A realtime agile planning web app powered by HTML5 WebSocket and nodejs/Socket.IO.
