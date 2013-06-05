@@ -54,6 +54,7 @@
   * [keesun/mod-socket-io](https://github.com/keesun/mod-socket-io) (Vert.x module, Compatible with 0.9+)
   * [nkzawa/socket.io-client.java](https://github.com/nkzawa/socket.io-client.java) (Compatible with 1.0)
   * [nkzawa/engine.io-client.java](https://github.com/nkzawa/engine.io-client.java)
+  * [mrniko/netty-socketio](https://github.com/mrniko/netty-socketio)
 * **Lua**
   * [ignacio/LuaNode-Socket.IO](https://github.com/ignacio/LuaNode-Socket.IO)
 * **Objective-C**
