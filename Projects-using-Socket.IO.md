@@ -29,3 +29,4 @@
 * [pinitto.me](https://pinitto.me) An open-source realtime infinite virtual corkboard - used for task management, sprint planning, etc
 * [XMPP For the Web (XMPP-FTW)](https://xmpp-ftw.jit.su) A translation proxy server which allows you to use the power of XMPP over a websocket but in JSON format.
 * [Urbien, the world's first app network] (http://urbien.com). Any Urbien app acquires WebRTC Video & text chat capabilities, with the signaling via socket.io. Urbien's full mobile client [Urbini](http://github.com/urbien/urbini) is on github.
+* [Sails.js](http://sailsjs.org) An MVC framework that normalizes Socket.io messages and HTTP requests to the Express API.
