@@ -29,6 +29,7 @@
 * [Node.js para leigos - Explorando Real-time (Brazilian Portuguese)](http://udgwebdev.com/node-js-para-leigos-explorando-real-time)
 * [Real-time com Socket.IO no Node.js (Brazilian Portuguese)](http://udgwebdev.com/real-time-com-socket-io-no-nodejs)
 
+Also checkout [Socket.io on Hacker Notes](http://www.thehackernotes.com/LearnBoost/socket.io)
 ### Presentations and slides
 
 * [nodecamp.eu 2011 (slides)](http://www.slideshare.net/3rdEden/socketio-8284496)
