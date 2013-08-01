@@ -61,7 +61,7 @@ io.set('store', new RedisStore({
 * **logger** defaults to `Logger`
  * A logger instance that is used to output
   log information. See
-  [Logger](https://github.com/LearnBoost/Socket.IO/blob/master/lib/logger.js)
+  [Logger](https://github.com/LearnBoost/Socket.IO/blob/0.9.14/lib/logger.js)
   for working implementation.
 
 * **static** defaults to `Static`
