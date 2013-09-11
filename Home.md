@@ -10,7 +10,7 @@
 * [Using rooms](https://github.com/LearnBoost/socket.io/wiki/Rooms)
 
 ### FAQ
-
+* [How do I send a response to all clients except sender?](https://github.com/LearnBoost/socket.io/wiki/How-do-I-send-a-response-to-all-clients-except-sender%3F)
 * [How do I contribute to Socket.IO](https://github.com/LearnBoost/socket.io/wiki/Contributing)
 * [How do I serve the client?](https://github.com/LearnBoost/Socket.IO/wiki/How-do-I-serve-the-client)
 * [How does the Socket.IO protocol work](https://github.com/LearnBoost/socket.io-spec)
