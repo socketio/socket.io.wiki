@@ -266,7 +266,7 @@ This will instruct the `policyfile` server to only serve inline policy file requ
 ### Client
 
 * **resource** defaults to `socket.io`
-  * Note the subtle diff difference between the server, this one is missing
+  * Note the subtle difference between the server, this one is missing
   a `/`. These 2 should be in sync with the server to prevent mismatches.
 
 * **connect timeout** defaults to `10000` ms
