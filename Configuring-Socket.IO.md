@@ -88,11 +88,8 @@ createClient(port, hostname, options)
 
  * `flashsocket` will not activate on Chrome or other browsers that fully support WebSockets, even if `flashsocket` is specified as the only transport. To test `flashsocket`, use IE 8 or IE 9, or other browsers that don't natively support WebSockets.
 
-* **authorization** defaults to `false` * Global authorization for Socket.IO
- access, this is called when the initial handshake is performed with the
- server. See [Authorization and
- handshaking](https://github.com/LearnBoost/socket.io/wiki/Authorizing) for
- detailed information.
+* **authorization** defaults to `false`
+ * Global authorization for Socket.IO access, this is called when the initial handshake is performed with the server. See [Authorization and handshaking](https://github.com/LearnBoost/socket.io/wiki/Authorizing) for detailed information.
 
 * **log level** defaults to `3`
  * The amount of detail that the server should output to the logger.
