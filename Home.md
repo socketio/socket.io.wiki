@@ -65,6 +65,8 @@ Also checkout [Socket.io on Hacker Notes](http://www.thehackernotes.com/LearnBoo
   * [yongboy/c_socket.io_server](https://github.com/yongboy/c_socket.io_server) (Currently compatible with 0.9+, in development)
 * **C++**
   * [ebshimizu/socket.io-clientpp](https://github.com/ebshimizu/socket.io-clientpp)
+* **C++ / Cocos2d-x**
+  * [SocketIO client in Cocos2d-x 3.0 develop branch](https://github.com/cocos2d/cocos2d-x/blob/develop/cocos/network/SocketIO.cpp)
 * **QT QML**
   * [misterion/qml-websocket](https://github.com/misterion/qml-websocket)
 * **Perl**
