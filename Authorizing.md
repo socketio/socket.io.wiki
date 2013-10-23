@@ -18,7 +18,7 @@ requests).
 When the server receives a connection it will start gathering data from the
 request that might be needed later. This is done for two reasons:
 
-1.  Users might want authorize the clients based on information from the
+1.  Users might want to authorize the clients based on information from the
     headers or IP address.
 2.  Not all transports sends headers when they attempt to establish a real time
     connection with the server, so we store the handshake data internally so we
