@@ -12,6 +12,8 @@ The following options can be configured.
  * The origins that are allowed to connect to
   the Socket.IO server.
 
+**Security Note: If your socket.io server uses HTTP Cookies for authentication, the origins option should be restricted to only trusted hosts. Leaving the default value can lead to third party sites performing authenticated cross-domain requests to your socket.io endpoints and accessing unauthorized application data.**
+
 * **store** defaults to `MemoryStore`
  * A store instance that is used to for
   client storage logic. See
