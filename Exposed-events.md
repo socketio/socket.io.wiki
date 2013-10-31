@@ -24,7 +24,7 @@ On the client, assuming `var socket = io.connect(host, options)`,
  - `socket.on('reconnect', function () {})` - "reconnect" is emitted when socket.io successfully reconnected to the server.
  - `socket.on('reconnecting', function () {})` - "reconnecting" is emitted when the socket is attempting to reconnect with the server.
 
-## Order of Events
+## Order of Client Events
 
 When you first connect:
 
