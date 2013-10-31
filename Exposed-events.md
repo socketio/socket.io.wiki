@@ -23,3 +23,23 @@ On the client, assuming `var socket = io.connect(host, options)`,
  - `socket.on('reconnect_failed', function () {})` - "reconnect_failed" is emitted when socket.io fails to re-establish a working connection after the connection was dropped.  
  - `socket.on('reconnect', function () {})` - "reconnect" is emitted when socket.io successfully reconnected to the server.
  - `socket.on('reconnecting', function () {})` - "reconnecting" is emitted when the socket is attempting to reconnect with the server.
+
+## Order of Events
+
+When you first connect:
+
+- connecting
+- connect
+
+When you momentarily lose connection:
+
+- disconnect
+- reconnecting (1 or more times)
+- connecting
+- reconnect
+- connect
+
+Losing connection completely:
+
+- disconnect
+- reconnecting (repeatedly)
