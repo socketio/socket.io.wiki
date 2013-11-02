@@ -104,8 +104,8 @@ createClient(port, hostname, options)
  * Whether to color the log type when output to the logger.
 
 * **close timeout** defaults to `60` seconds
- * The timeout for the client, when it closes the connection it still X amounts
- of seconds to do re open of the connection. This value is sent to the client
+ * The timeout for the client – when it closes the connection it still has X amounts
+ of seconds to re-open the connection. This value is sent to the client
  after a successful handshake.
 
 * **heartbeat timeout** defaults to `60` seconds
