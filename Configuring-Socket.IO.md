@@ -84,7 +84,7 @@ createClient(port, hostname, options)
  client and the server.
 
 * **transports** defaults to `websocket, htmlfile, xhr-polling, jsonp-polling`
- * A array of allowed transport methods. The flashsocket transport is disabled
+ * An array of allowed transport methods. The flashsocket transport is disabled
  by default, and can be enabled by setting the transports with the
  `flashsocket` option included. 
 
