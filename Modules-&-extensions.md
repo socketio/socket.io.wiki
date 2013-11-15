@@ -2,7 +2,8 @@
 * [session-web-sockets](https://github.com/kazuyukitanimura/session-web-sockets) — Pass session to (Socket.IO-node) in a secure manner.
 * [socket-logger](https://github.com/saikat/socket-logger/) — JSON-parsable logs for Socket.IO that can push log messages to a client over Socket.IO.
 * [websocket.MQ](https://github.com/networkimprov/websocket.MQ) — Reliable message queue server accessible via websockets, socket.IO, etc
-* [socket.io-mongo](https://github.com/kof/socket.io-mongo) MongoDB store for socket.io, using capped collection and tailable cursors.
+* [socket.io-mongo](https://github.com/kof/socket.io-mongo) — MongoDB store for socket.io, using capped collection and tailable cursors.
+* [passport.socketio](https://github.com/jfromaniello/passport.socketio) — Access Passport.js user information from socket.io connection.
 
 ## Node to Node socket.io
 * [socket.io-client](https://github.com/LearnBoost/socket.io-client) — The new implementation of nodejs socket.io client.
