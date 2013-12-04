@@ -68,6 +68,6 @@ For namespaces call `io.of('namespace').clients('room')`
 
 ## Rooms a client has joined
 
-You can get a list of rooms a particular client socket has joined by looking in `io.sockets.manager.roomClients[socket.id]`. Again, the room name will have a leading `/` character.
+You can get a dictionary of rooms a particular client socket has joined by looking in `io.sockets.manager.roomClients[socket.id]`. Again, the room name will have a leading `/` character, but the name with and without the leading '/' will be in the dictionary, and their values will be true.
 
 It is important to note that all clients are automatically joined to a room with a blank name. This is a catch-all room that contains a list of all connected clients. It will show up as a key with a value of `""` in lists of room names.
