@@ -16,4 +16,4 @@ From http://stackoverflow.com/questions/10058226/send-response-to-all-clients-ex
     io.sockets.in('game').emit('message', 'cool game');
 
     // sending to individual socketid
-    io.sockets.sockets(socketid).emit('message', 'for your eyes only');
+    io.sockets.socket(socketid).emit('message', 'for your eyes only');
