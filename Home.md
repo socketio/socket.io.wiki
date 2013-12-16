@@ -28,6 +28,7 @@
 * [Real time game with NodeJS and Socket.io](http://krasimirtsonev.com/blog/article/Real-time-chat-with-NodeJS-Socketio-and-ExpressJS)
 * [Node.js para leigos - Explorando Real-time (Brazilian Portuguese)](http://udgwebdev.com/node-js-para-leigos-explorando-real-time)
 * [Real-time com Socket.IO no Node.js (Brazilian Portuguese)](http://udgwebdev.com/real-time-com-socket-io-no-nodejs)
+* [Socket.IO com Redis (Brazilian Portuguese)](http://udgwebdev.com/socket-io-com-redis)
 
 Also checkout [Socket.io on Hacker Notes](http://www.thehackernotes.com/LearnBoost/socket.io)
 ### Presentations and slides
