@@ -106,7 +106,7 @@ There are probably a few more things here and there, so just checkout the style 
 
 ## Wiki
 
-Creating new wiki's or updating existing wiki's is a great way to contribute to Socket.IO. There is no such thing as too much documentation. Working on wiki's is a lot easier than forking a repository as you can just get started directly by pressing the `edit page` button at the top of a page.
+Creating new wikis or updating existing wiki's is a great way to contribute to Socket.IO. There is no such thing as too much documentation. Working on wiki's is a lot easier than forking a repository as you can just get started directly by pressing the `edit page` button at the top of a page.
 
 There enough subjects to be covered:
 
