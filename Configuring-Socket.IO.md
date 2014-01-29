@@ -24,7 +24,7 @@ The following options can be configured.
   database as man in the middle.
   
   Example:
-  ```javascript
+```javascript
 var RedisStore = require('socket.io/lib/stores/redis')
   , redis  = require('socket.io/node_modules/redis')
   , pub    = redis.createClient()
@@ -36,7 +36,7 @@ io.set('store', new RedisStore({
 , redisSub : sub
 , redisClient : client
 }));
-  ```
+```
 
   If your Redis server uses a password, you must auth the client objects ahead of time, and you **must** pass in the redis module you used to create those clients as an option to the RedisStore constructor:
 
