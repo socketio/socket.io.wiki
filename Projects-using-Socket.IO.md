@@ -32,3 +32,4 @@ This is a list of open source projects that leverage Socket.IO. This is exclusiv
 * [Urbien, the world's first app network] (http://urbien.com). Any Urbien app acquires WebRTC Video & text chat capabilities, with the signaling via socket.io. Urbien's full mobile client [Urbini](http://github.com/urbien/urbini) is on github.
 * [Sails.js](http://sailsjs.org) An MVC framework that normalizes Socket.io messages and HTTP requests to the Express API.
 * [NodeBB](http://nodebb.org) A forum powered by Node.js, Redis, and Socket.io
+* [ChessDuo](http://www.chessduo.com/en) a Realtime Multiplayer Chess Website
