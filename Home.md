@@ -21,14 +21,18 @@
 * [HAProxy and Socket.IO](http://stackoverflow.com/questions/4360221/haproxy-websocket-disconnection/4737648#4737648) ([with SSL](http://www.exratione.com/2012/12/websockets-over-ssl-haproxy-nodejs-nginx/))
 * [Varnish and Socket.IO](https://github.com/LearnBoost/socket.io/wiki/Varnish-and-Socket.IO)
 * [Socket.IO Express and Sessions](http://www.danielbaulig.de/socket-ioexpress/)
-* [Compartilhando Sessions entre Socket.IO e Express (Brazilian Portuguese)](http://www.udgwebdev.com/nodejs-express-socketio-e-sessions/)
 * [Socket.IO Express and Sessions via session.socket.io (SessionSockets)](https://github.com/functioncallback/session.socket.io)
 * [Socket.IO on Clouds](https://github.com/pubnub/pubnub-api/tree/master/socket.io)
 * [Authorization with Passport.js and Socket.IO](https://github.com/jfromaniello/passport.socketio)
 * [Real time game with NodeJS and Socket.io](http://krasimirtsonev.com/blog/article/Real-time-chat-with-NodeJS-Socketio-and-ExpressJS)
+* [Socket.IO tagged questions on StackOverflow](http://stackoverflow.com/questions/tagged/socket.io)
+
+In Brazilian Portuguese:
+* [Compartilhando Sessions entre Socket.IO e Express (Brazilian Portuguese)](http://www.udgwebdev.com/nodejs-express-socketio-e-sessions/)
 * [Node.js para leigos - Explorando Real-time (Brazilian Portuguese)](http://udgwebdev.com/node-js-para-leigos-explorando-real-time)
 * [Real-time com Socket.IO no Node.js (Brazilian Portuguese)](http://udgwebdev.com/real-time-com-socket-io-no-nodejs)
 * [Socket.IO com Redis (Brazilian Portuguese)](http://udgwebdev.com/socket-io-com-redis)
+
 
 Also checkout [Socket.io on Hacker Notes](http://www.thehackernotes.com/LearnBoost/socket.io)
 ### Presentations and slides
