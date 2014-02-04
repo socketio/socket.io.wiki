@@ -109,12 +109,12 @@ createClient(port, hostname, options)
  after a successful handshake.
 
 * **heartbeat timeout** defaults to `60` seconds
- * The timeout for the server, we should receive a heartbeat from the client
- within this interval. This should be greater than the `heartbeat interval`.
+ * The timeout for the client, we should receive a heartbeat from the server
+ within this interval. This should be greater than the `heartbeat interval`. This value is sent to the client after a successful handshake.
 
 * **heartbeat interval** defaults to `25` seconds
- * The timeout for the client when it should send a new heartbeat to the
- server. This value is sent to the client after a successful handshake.
+ * The timeout for the server when it should send a new heartbeat to the
+ client.
 
 * **polling duration** defaults to `20` seconds
  * The maximum duration of one HTTP poll, if it exceeds this limit it will be
