@@ -33,3 +33,4 @@ This is a list of open source projects that leverage Socket.IO. This is exclusiv
 * [Sails.js](http://sailsjs.org) An MVC framework that normalizes Socket.io messages and HTTP requests to the Express API.
 * [NodeBB](http://nodebb.org) A forum powered by Node.js, Redis, and Socket.io
 * [ChessDuo](http://www.chessduo.com/en) a Realtime Multiplayer Chess Website
+* [Owlin](http://owlin.com/) a Realtime online news analysis tool
