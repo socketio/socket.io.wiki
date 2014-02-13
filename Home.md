@@ -52,6 +52,7 @@ Also checkout [Socket.io on Hacker Notes](http://www.thehackernotes.com/LearnBoo
   * [koush/AndroidAsync](https://github.com/koush/AndroidAsync#androidasync-also-supports-socketio)
   * [koush/android-websockets (Deprecated)](https://github.com/koush/android-websockets)
 * **Java**
+  * [mrniko/netty-socketio](https://github.com/mrniko/netty-socketio)(Currently compatible with 0.7+)
   * [ibdknox/socket.io-netty](https://github.com/ibdknox/socket.io-netty)
   * [Ovea/Socket.IO-Java](https://github.com/Ovea/Socket.IO-Java)
   * [Gottox/socket.io-java-client](https://github.com/Gottox/socket.io-java-client)
@@ -60,7 +61,6 @@ Also checkout [Socket.io on Hacker Notes](http://www.thehackernotes.com/LearnBoo
   * [keesun/mod-socket-io](https://github.com/keesun/mod-socket-io) (Vert.x module, Compatible with 0.9+)
   * [nkzawa/socket.io-client.java](https://github.com/nkzawa/socket.io-client.java) (Compatible with 1.0)
   * [nkzawa/engine.io-client.java](https://github.com/nkzawa/engine.io-client.java)
-  * [mrniko/netty-socketio](https://github.com/mrniko/netty-socketio)
 * **Lua**
   * [ignacio/LuaNode-Socket.IO](https://github.com/ignacio/LuaNode-Socket.IO)
 * **Objective-C**
