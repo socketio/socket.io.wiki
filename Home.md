@@ -61,6 +61,8 @@ Also checkout [Socket.io on Hacker Notes](http://www.thehackernotes.com/LearnBoo
   * [keesun/mod-socket-io](https://github.com/keesun/mod-socket-io) (Vert.x module, Compatible with 0.9+)
   * [nkzawa/socket.io-client.java](https://github.com/nkzawa/socket.io-client.java) (Compatible with 1.0)
   * [nkzawa/engine.io-client.java](https://github.com/nkzawa/engine.io-client.java)
+* **Scala**
+  * [wandoulabs/spray-socketio](https://github.com/wandoulabs/spray-socketio) (Compatible with 0.9+)
 * **Lua**
   * [ignacio/LuaNode-Socket.IO](https://github.com/ignacio/LuaNode-Socket.IO)
 * **Objective-C**
