@@ -48,6 +48,8 @@ Also checkout [Socket.io on Hacker Notes](http://www.thehackernotes.com/LearnBoo
 * **Erlang**
   * [yrashk/socket.io-erlang](https://github.com/yrashk/socket.io-erlang)
   * [yongboy/erlang-scoketio](https://code.google.com/p/erlang-scoketio/) (Compatible with 0.9+)
+* **Haskell**
+  * [banacorn/socket.io-haskell](https://github.com/banacorn/socket.io-haskell)
 * **Android**
   * [koush/AndroidAsync](https://github.com/koush/AndroidAsync#androidasync-also-supports-socketio)
   * [koush/android-websockets (Deprecated)](https://github.com/koush/android-websockets)
