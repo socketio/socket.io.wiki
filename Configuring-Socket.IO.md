@@ -81,7 +81,7 @@ createClient(port, hostname, options)
 * **resource** defaults to `/socket.io`
  * The begin point where Socket.IO
  starts looking for incoming connections.  This should be the same between the
- client and the server.
+ client and the server. Client-side prepends this value with `/`. Server-side does not.
 
 * **transports** defaults to `websocket, htmlfile, xhr-polling, jsonp-polling`
  * An array of allowed transport methods. The flashsocket transport is disabled
