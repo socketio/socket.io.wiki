@@ -89,6 +89,7 @@ Also checkout [Socket.io on Hacker Notes](http://www.thehackernotes.com/LearnBoo
   * [MrJoes/tornadio](https://github.com/MrJoes/tornadio) (0.6)
   * [gevent-socketio](https://github.com/abourget/gevent-socketio)
   * [django-socketio](https://github.com/stephenmcd/django-socketio)
+  * [flask-socketio](https://github.com/miguelgrinberg/Flask-SocketIO)
 * **Ruby**
   * [dkastner/Socket.io-ruby](https://github.com/dkastner/Socket.io-ruby)
   * [markjeee/Socket.IO-rack](https://github.com/markjeee/Socket.IO-rack)
