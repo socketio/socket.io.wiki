@@ -71,7 +71,7 @@ createClient(port, hostname, options)
 * **static** defaults to `Static`
  * A Static instance that is used to serve the
   socket.io client and its dependencies. See
-  [Static](https://github.com/LearnBoost/socket.io/blob/master/lib/static.js)
+  [Static](https://github.com/LearnBoost/socket.io/blob/master/lib/static.js) **[Broken Link]**
   for working implementation.
 
 * **heartbeats** defaults to `true`
