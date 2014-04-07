@@ -82,7 +82,16 @@ Neat. In both cases, these messages reach all clients connected to the default '
 
 ## Configuration differences
 
-### Fill this in later
+### io.set is gone
+
+Instead do configuration in server initialization like this:
+```js
+var socket = require('socket.io').listen(80, {
+  // options go here
+});
+```
+
+Options like log-level are gone. `io.set('transports')`, `io.set('heartbeat interval')`, `io.set('heartbeat timeout'`, and `io.set('resource')` are still supported for backwards compatibility.
 
 ## Parser / Protocol differences
 This is only relevant for updating things like socket.io implementations in other languages, custom socket.io clients, etc.
