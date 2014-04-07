@@ -16,7 +16,7 @@ This pattern should hopefully be making sense at this point. The names of the fi
 Debug also works in the browser; logs are persisted to localstorage.
 To use: open the developer console and type `debug.enable('socket.io:*')` (or any debug level) and then refresh the page. Everything is logged until you run `debug.disable()`.
 
-See more at the debug documentation [here](https://www.npmjs.org/package/debug)
+See more at the debug documentation [here](https://www.npmjs.org/package/debug).
 
 ## Broadcasting differences
 
