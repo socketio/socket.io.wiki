@@ -6,6 +6,17 @@ This will explain the main differences between 0.9x and 1.0, and should help eas
 
 ## Broadcasting differences
 
+### Broadcasting to all clients in default namespace
+Previously we had:
+```js
+io.sockets.emit('eventname', 'eventdata');
+```
+Now we have:
+```js
+io.emit('eventname', 'eventdata');
+```
+Neat. In both cases, these messages reach all clients connected to the default '/' namespace, but not clients in other namespaces. The older version still works, by the way.
+
 ## Parser / Protocol differences
 This is only relevant for updating things like socket.io implementations in other languages, custom socket.io clients, etc.
 
