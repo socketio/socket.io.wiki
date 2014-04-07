@@ -7,6 +7,7 @@
 * [socket.io-adapter](https://github.com/LearnBoost/socket.io-adapter) - The default socket.io in-memory adapter.
 * [socket.io-redis](https://github.com/Automattic/socket.io-redis) - A socket.io adapter using redis.
 * [socket.io-emitter](https://github.com/Automattic/socket.io-emitter) - allows communication with socket.io servers from non-socket.io processes
+* [socket.io-parser](https://github.com/Automattic/socket.io-parser) - default socket.io-protocol implementation that facilitates communication between socket.io and socket.io-client
 
 ## Node to Node socket.io
 * [socket.io-client](https://github.com/LearnBoost/socket.io-client) — The new implementation of nodejs socket.io client.
