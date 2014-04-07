@@ -4,6 +4,20 @@ This will explain the main differences between 0.9x and 1.0, and should help eas
 
 ## Log differences
 
+### Logging is now based on debug
+To print all debug logging, set the environment variable DEBUG to &#42;. ie: `DEBUG=* node index.js`
+
+To print only socket.io related logging: `DEBUG=socket.io:* node index.js`.
+
+To print logging only from the socket object: `DEBUG=socket.io:socket node index.js`.
+
+This pattern should hopefully be making sense at this point. The names of the files in socket.io/lib are equivalent to their debug names.
+
+Debug also works in the browser; logs are persisted to localstorage.
+To use: open the developer console and type `debug.enable('socket.io:*')` (or any debug level) and then refresh the page. Everything is logged until you run `debug.disable()`.
+
+See more at the debug documentation [here](https://www.npmjs.org/package/debug)
+
 ## Broadcasting differences
 
 ### Broadcasting to all clients in default namespace
