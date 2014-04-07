@@ -4,6 +4,9 @@
 * [websocket.MQ](https://github.com/networkimprov/websocket.MQ) — Reliable message queue server accessible via websockets, socket.IO, etc
 * [socket.io-mongo](https://github.com/kof/socket.io-mongo) — MongoDB store for socket.io, using capped collection and tailable cursors.
 * [passport.socketio](https://github.com/jfromaniello/passport.socketio) — Access Passport.js user information from socket.io connection.
+* [socket.io-adapter](https://github.com/LearnBoost/socket.io-adapter) - The default socket.io in-memory adapter.
+* [socket.io-redis](https://github.com/Automattic/socket.io-redis) - A socket.io adapter using redis.
+* [socket.io-emitter](https://github.com/Automattic/socket.io-emitter) - allows communication with socket.io servers from non-socket.io processes
 
 ## Node to Node socket.io
 * [socket.io-client](https://github.com/LearnBoost/socket.io-client) — The new implementation of nodejs socket.io client.
