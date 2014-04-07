@@ -2,6 +2,47 @@ This will explain the main differences between 0.9x and 1.0, and should help eas
 
 ## Authentication differences
 
+### Socket.io uses middleware now
+You can give a Socket.io server arbitrary functions via `io.use()` that are run when a socket is created. Check out this example:
+```js
+var srv = http();
+var sio = require('socket.io')(srv);
+var run = 0;
+sio.use(function(socket, next){
+  run++; // 0 -> 1
+  next();
+});
+sio.use(function(socket, next) {
+  run++; // 1 -> 2
+  next();
+});
+var socket = require('socket.io-client')();
+socket.on('connect', function(){
+  // run == 2 here
+});
+```
+
+### ... so its cleaner to do auth via middleware now
+The old `io.set()` and `io.get()` methods are deprecated and only supported for backwards compatibility. Here is a translation of an old authorization example into middleware-style.
+
+```js
+io.set('authorization', function (handshakeData, callback) {
+  // make sure the handshake data looks good
+  callback(null, true); // error first, 'authorized' boolean second 
+});
+```
+vs.
+```js
+this.use(function(socket, next) {
+  var handshakeData = socket.request;
+  // make sure the handshake data looks good as before
+  // if error do this:
+    // next(new Error('not authorized');
+  // else just call next
+  next();
+});
+```
+
 ## Log differences
 
 ### Logging is now based on debug
@@ -29,7 +70,11 @@ Now we have:
 ```js
 io.emit('eventname', 'eventdata');
 ```
-Neat. In both cases, these messages reach all clients connected to the default '/' namespace, but not clients in other namespaces. The older version still works, by the way.
+Neat. In both cases, these messages reach all clients connected to the default '/' namespace, but not clients in other namespaces. The older version still works but this is nice shortcut.
+
+## Configuration differences
+
+### Fill this in later
 
 ## Parser / Protocol differences
 This is only relevant for updating things like socket.io implementations in other languages, custom socket.io clients, etc.
