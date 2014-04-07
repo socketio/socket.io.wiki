@@ -33,12 +33,20 @@ io.set('authorization', function (handshakeData, callback) {
 ```
 vs.
 ```js
-this.use(function(socket, next) {
+io.use(function(socket, next) {
   var handshakeData = socket.request;
   // make sure the handshake data looks good as before
   // if error do this:
     // next(new Error('not authorized');
   // else just call next
+  next();
+});
+```
+
+### Namespace authorization?
+```js
+io.of('/namespace').use(function(socket, next) {
+  var handshakeData = socket.request;
   next();
 });
 ```
