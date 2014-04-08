@@ -17,3 +17,8 @@ Socket.io client can also include optional version numbers, in order to maximize
 ```
 
 If you choose to serve the client through other means, you can clone the `socket.io-client` repository and look at the `dist/` subdirectory.
+
+Here's a nice way to bundle it with your own client-side code if you're using browserify:
+```js
+var io = require('socket.io-client');
+```
