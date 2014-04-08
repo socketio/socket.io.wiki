@@ -1,4 +1,4 @@
-This will explain the main differences between 0.9x and 1.0, and should help ease the migration process. It's gonna rule!!
+This should explain the main differences between 0.9x and 1.0, and should help ease the migration process. It's gonna rule, and is still a work in progress.
 
 ## Authentication differences
 
