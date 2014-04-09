@@ -67,18 +67,32 @@ To use: open the developer console and type `debug.enable('socket.io:*')` (or an
 
 See more at the debug documentation [here](https://www.npmjs.org/package/debug).
 
-## Broadcasting differences
+## Shortcuts
+
+In general there are some new shortcuts for common things. The old versions should still work, but shortcuts are nice.
 
 ### Broadcasting to all clients in default namespace
-Previously we had:
+Previously:
 ```js
 io.sockets.emit('eventname', 'eventdata');
 ```
-Now we have:
+Now:
 ```js
 io.emit('eventname', 'eventdata');
 ```
-Neat. In both cases, these messages reach all clients connected to the default '/' namespace, but not clients in other namespaces. The older version still works but this is nice shortcut.
+Neat. Note that in both cases, these messages reach all clients connected to the default '/' namespace, but not clients in other namespaces.
+
+### Starting the server
+Previously:
+```js
+var io = require('socket.io');
+var socket = io.listen(80, { /* options */ });
+```
+Now:
+```js
+var io = require('socket.io');
+var socket = io({ /* options */ });
+````
 
 ## Configuration differences
 
@@ -86,7 +100,7 @@ Neat. In both cases, these messages reach all clients connected to the default '
 
 Instead do configuration in server initialization like this:
 ```js
-var socket = require('socket.io').listen(80, {
+var socket = require('socket.io')({
   // options go here
 });
 ```
