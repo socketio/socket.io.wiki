@@ -94,6 +94,17 @@ var io = require('socket.io');
 var socket = io({ /* options */ });
 ````
 
+## Exposed Events
+Some of the reserved events from before seem to be missing from 1.0.
+
+Those include: `'connecting'`, `'connect_failed'`, `'reconnect_failed'`, `'reconnect'`, and `'reconnecting'`. The newer architecture aims to simplify the connection / reconnection process and reduce the number of reserved events to prevent collision.
+
+I'm not 100% sure if this is correct yet, about the exposed events. Looking through the source though this seems to be the case.
+
+On a reconnection now instead of `'reconnect'` another `'connect'` event is fired instead.
+
+As for the `'(re)connecting'` and `'(re)connect_failed'` events: connection failure can probably be assumed from lack of successful connection, and the same can be said for connecting.
+
 ## Configuration differences
 
 ### io.set is gone
