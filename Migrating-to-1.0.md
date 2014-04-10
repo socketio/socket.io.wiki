@@ -103,7 +103,16 @@ I'm not 100% sure if this is correct yet, about the exposed events. Looking thro
 
 On a reconnection now instead of `'reconnect'` another `'connect'` event is fired instead.
 
-As for the `'(re)connecting'` and `'(re)connect_failed'` events: connection failure can probably be assumed from lack of successful connection, and the same can be said for connecting.
+As for the `'(re)connecting'` and `'(re)connect_failed'` socket events: connection failure can probably be assumed from lack of successful connection, and the same can be said for connecting.
+
+The socket.io-client manager (lib/manager.js) emits `'connect_error'`, `'connect_timeout'`, `'open'`, `'close'`, `'reconnect_failed'`, `'reconnect_attempt'`, and `'reconnect_error'` events via Emitter (not through socket.io). You can subscribe to these by providing a manager to sockets and listening like so:
+```js
+var manager = io.Manager('url', { /* options */ });
+var socket = manager.socket('/namespace');
+manager.on('event_name_like_reconnect_attempt', function() {
+
+}); 
+```
 
 ## Configuration differences
 
