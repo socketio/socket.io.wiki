@@ -248,7 +248,7 @@ io.set('transports', [
 ]);
 ```
 
-Heroku has provided their own [recommended set of options](http://devcenter.heroku.com/articles/using-socket-io-with-node-js-on-heroku) because they do not support WebSockets unlike other hosting services.
+Heroku has provided their own [recommended set of options](http://devcenter.heroku.com/articles/using-socket-io-with-node-js-on-heroku).
 
 If you are using a hosting provider that doesn't allow you to start servers other than on port 80 or the provided port and you still want to support flashsockets you can set the `flash policy port` to `-1` before you set the transports option.
 
