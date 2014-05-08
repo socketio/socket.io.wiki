@@ -23,7 +23,7 @@ These tests were preformed using a non-https connection. Browser cache was disab
 
 * Non-WebSockets connections were never an issue
 * WebSockets are not blocked by most firewalls. (Only Avast, AVG and BitDefender block)
-* Most blocking firewalls *do* allow WebSockets on port 843
+* Most blocking firewalls *do* allow WebSockets on port 443
 
 ## Test Results
 
