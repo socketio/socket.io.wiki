@@ -35,7 +35,7 @@ In Brazilian Portuguese:
 * [Socket.IO com Redis (Brazilian Portuguese)](http://udgwebdev.com/socket-io-com-redis)
 
 
-Also checkout [Socket.io on Hacker Notes](http://www.thehackernotes.com/LearnBoost/socket.io)
+Also checkout [Socket.io on Hacker Notes](http://hackernotes.org/LearnBoost/socket.io)
 ### Presentations and slides
 
 * [nodecamp.eu 2011 (slides)](http://www.slideshare.net/3rdEden/socketio-8284496)
