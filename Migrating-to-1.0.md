@@ -51,6 +51,17 @@ io.of('/namespace').use(function(socket, next) {
 });
 ```
 
+## socket.io-client changes
+
+The `force new connection` option has been changed to `forceNew`. So, when creating a new socket client and forcing a new connection, do something like this:
+```js
+var socket = io('http://localhost', {forceNew: true});
+socket.on('connect', function() {
+  // Connected!
+})
+```
+
+
 ## Log differences
 
 ### Logging is now based on debug
