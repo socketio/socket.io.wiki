@@ -51,6 +51,24 @@ io.of('/namespace').use(function(socket, next) {
 });
 ```
 
+## RedisStore Changes
+
+If you were using the RedisStore included with 0.9, you will need to change things a bit for 1.0. First, you'll need to install the socket.io-redis module:
+```
+npm install socket.io-redis --save
+```
+
+Then, from within your node app, you'll need to replace your previous socket.io+redis-related configuration code with the following:
+```js
+var redis = require('socket.io-redis')
+
+io.adapter(redis({
+    host: 'localhost',
+    port: 6379
+}))
+```
+
+
 ## socket.io-client changes
 
 The `force new connection` option has been changed to `forceNew`. So, when creating a new socket client and forcing a new connection, do something like this:
