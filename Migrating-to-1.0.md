@@ -60,12 +60,12 @@ npm install socket.io-redis --save
 
 Then, from within your node app, you'll need to replace your previous socket.io+redis-related configuration code with the following:
 ```js
-var redis = require('socket.io-redis')
+var redis = require('socket.io-redis');
 
 io.adapter(redis({
-    host: 'localhost',
-    port: 6379
-}))
+  host: 'localhost',
+  port: 6379
+}));
 ```
 
 
@@ -76,7 +76,7 @@ The `force new connection` option has been changed to `forceNew`. So, when creat
 var socket = io('http://localhost', {forceNew: true});
 socket.on('connect', function() {
   // Connected!
-})
+});
 ```
 
 
