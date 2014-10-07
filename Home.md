@@ -1,3 +1,7 @@
+For up to date information, please head to: http://socket.io
+
+This wiki is deprecated
+
 ### Main Pages
 
 * [Modules and Extensions](https://github.com/LearnBoost/Socket.IO/wiki/Modules-&-Extensions)
