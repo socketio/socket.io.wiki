@@ -1,6 +1,7 @@
-For up to date information, please head to: http://socket.io
+# For up to date information, please head to: http://socket.io
+# This wiki is deprecated
 
-This wiki is deprecated
+***
 
 ### Main Pages
 
