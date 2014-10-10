@@ -58,16 +58,10 @@ Emitting an event to all clients in a namespace of a particular room
 
 ## All rooms
 
-A list of all rooms can be found by looking in `io.sockets.manager.rooms`. This is a hash, with the room name as a key to an array of socket IDs. Note that the room names will have a leading `/` character. This is used internally and does not have to be referenced when joining, leaving or emitting to rooms.
-
-## Clients in a room
-
-If you want a list of clients in a particular room, call `io.sockets.clients('room')`. This will return Socket instances of all clients in the room.
-
-For namespaces call `io.of('namespace').clients('room')`
+A list of all rooms can be found by looking in `io.sockets.adapter.rooms`. This is a hash, with the room name as a key to an array of socket IDs. To find the rooms for a different namespace call `io.of('namespace').adapter.rooms`.
 
 ## Rooms a client has joined
 
-You can get a dictionary of rooms a particular client socket has joined by looking in `io.sockets.manager.roomClients[socket.id]`. Again, the room name will have a leading `/` character, but the name with and without the leading '/' will be in the dictionary, and their values will be true.
+You can get an array of rooms a particular client socket has joined by looking in `socket.rooms`.
 
-It is important to note that all clients are automatically joined to a room with a blank name. This is a catch-all room that contains a list of all connected clients. It will show up as a key with a value of `""` in lists of room names.
+It is important to note that all clients are automatically joined to a room with the same id as the socket. This is the default room for the socket.
