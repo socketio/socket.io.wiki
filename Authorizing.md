@@ -140,12 +140,12 @@ sio.on('connect', function (){
 ```
 
 #Namespace authorization
-Authorization can also be per namespace, this might give you more flexibility
-for example you might have namespace for public usage such as chat box and have
+Authorization can also be per namespace, this might give you more flexibility.
+For example you might have namespace for public usage such as chat box and have
 extra support chat box for registered members.
 
 All the namespaces come with `authorization` method. This chainable method can
-be used to register a authorization method for the namespace. The function's
+be used to register an authorization method for the namespace. The function's
 arguments are identical to the global authorization function.
 
 ```js
