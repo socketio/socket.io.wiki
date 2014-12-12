@@ -93,7 +93,7 @@ io.configure(function (){
       } else {
         callback(null, false);
       }
-    }) 
+    });
   });
 });
 ```
