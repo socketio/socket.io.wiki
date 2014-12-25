@@ -1,3 +1,8 @@
+This page is for Socket.IO v0.9 and lower.
+## For up to date information, please head to: http://socket.io
+
+***
+
 # Configuring Socket.IO
 
 Socket.IO can be configured in the same fashion as you would do with your
