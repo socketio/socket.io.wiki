@@ -1,3 +1,8 @@
+This page is for Socket.IO v0.9 and lower.
+## For up to date information, please head to: http://socket.io
+
+***
+
 # Authorization and handshaking
 Socket.IO has support for 2 different authorization methods. Authorization
 can be applied globally which will be done during the initialization /
