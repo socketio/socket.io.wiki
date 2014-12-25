@@ -1,3 +1,8 @@
+This page is for Socket.IO v0.9 and lower.
+## For up to date information, please head to: http://socket.io
+
+***
+
 # Server
 
 On the server, assuming `var io = require('socket.io')`, 
