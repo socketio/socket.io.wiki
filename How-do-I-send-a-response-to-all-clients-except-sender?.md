@@ -17,5 +17,5 @@ socket.broadcast.to('game').emit('message', 'nice game');
 io.sockets.in('game').emit('message', 'cool game');
 
 // sending to individual socketid
-io.sockets.socket(socketid).emit('message', 'for your eyes only');
+io.to(socketid).emit('message', 'for your eyes only');
 ```
