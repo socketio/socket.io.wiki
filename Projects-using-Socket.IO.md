@@ -1,5 +1,6 @@
 This is a list of open source projects that leverage Socket.IO. This is exclusively for apps and plugins that are ready-to-use (eg: a chat program).
 
+* [Cloud9Trader] (https://www.cloud9trader.com) Real time platform for algorithmic trading.
 * [surespot encrypted messenger] (https://www.surespot.me) Encrypted messaging platform for text, image and voice messages.
 * [Cloud Commander] (http://cloudcmd.io) Cloud file manager with console and editor.
 * [Collabshot] (http://collabshot.com) Real time collaborative screenshot and images annotations, notes and chat.
