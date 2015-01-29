@@ -18,4 +18,10 @@ io.sockets.in('game').emit('message', 'cool game');
 
 // sending to individual socketid
 io.to(socketid).emit('message', 'for your eyes only');
+
+// send to all clients within the current namespace
+socket.nsp.emit('message', 'for everyone in the namespace');
+
+// send to all clients within the current namespace within a room
+socket.nsp.in('game').emit('message', 'to all my people in the game in this namespace');
 ```
