@@ -38,3 +38,4 @@ This is a list of open source projects that leverage Socket.IO. This is exclusiv
 * [Owlin](http://owlin.com/) a Realtime online news analysis tool
 * [Deet.io](http://deet.io/) a 15 minute anonymous chat application for you and friends. Never log in.
 * [Symple Video Chat](http://symple.sourcey.com/) Fully functional open source video chat demo using Socket.IO and WebRTC.
+* [nodeMirror] (https://www.npmjs.com/package/node-mirror) IDE and Admin Tool for node.js
