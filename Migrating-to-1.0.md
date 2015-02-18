@@ -34,7 +34,7 @@ io.set('authorization', function (handshakeData, callback) {
 vs.
 ```js
 io.use(function(socket, next) {
-  var handshakeData = socket.request;
+  var handshakeData = socket.handshake;
   // make sure the handshake data looks good as before
   // if error do this:
     // next(new Error('not authorized');
