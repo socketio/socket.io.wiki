@@ -46,7 +46,7 @@ io.use(function(socket, next) {
 ### Namespace authorization?
 ```js
 io.of('/namespace').use(function(socket, next) {
-  var handshakeData = socket.request;
+  var handshakeData = socket.handshake;
   next();
 });
 ```
